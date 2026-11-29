@@ -1093,9 +1093,25 @@
       .cat-table td.price .tax { font-size: 0.72rem; color: var(--ink-faint); margin-left: 4px; }
       .cat-table td .tag-note { margin-left: 8px; vertical-align: 2px; }
       .cat-note { font-size: 0.8rem; color: var(--ink-soft); margin: 14px 0 0; }
-      @media (max-width: 560px) {
-        table.cat-table { font-size: 0.85rem; }
-        .cat-table th, .cat-table td { padding-left: 10px; padding-right: 10px; }
+      @media (max-width: 720px) {
+        .cat-table thead { display: none; }
+        .cat-table, .cat-table tbody { display: block; }
+        .cat-table tr {
+          display: flex; flex-wrap: wrap; align-items: baseline;
+          padding: 10px 0;
+          border-bottom: 1px dashed var(--line);
+        }
+        .cat-table tr:last-child { border-bottom: none; }
+        .cat-table td { border-bottom: none; padding: 0 10px; box-sizing: border-box; }
+        .cat-table td.name {
+          flex: 1 1 100%; min-width: 0;
+          white-space: nowrap;
+          font-size: 0.84rem; letter-spacing: 0;
+          margin-bottom: 3px;
+        }
+        .cat-table td.name .en-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .cat-table td.date { flex: 0 0 auto; font-size: 0.82rem; }
+        .cat-table td.price { margin-left: auto; font-size: 0.9rem; }
       }
     </style>
   </head>
