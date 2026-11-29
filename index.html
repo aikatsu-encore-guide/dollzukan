@@ -1,0 +1,1984 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <title>ドール図鑑｜ブライスの締切・相場・カタログ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Kaisei+Decol:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      a { min-height: 2rem; }
+    </style>
+    <style>
+      :root {
+        --bg: #f4eff8;
+        --bg-soft: #ece3f4;
+        --surface: #fdfbfe;
+        --surface-2: #efe7f7;
+        --ink: #261433;
+        --ink-soft: #57436b;
+        --ink-faint: #7d6a92;
+        --plum: #2a1140;
+        --plum-deep: #1a0b29;
+        --plum-black: #12081d;
+        --violet: #6d3aa0;
+        --violet-bright: #8b5cc7;
+        --violet-pale: #cdbce6;
+        --gold: #b8934a;
+        --gold-bright: #d9ba77;
+        --gold-pale: #efe3c2;
+        --rose: #9c3d63;
+        --line: #d9cbe9;
+        --line-dark: #4a3266;
+        --on-plum: #f3ecfa;
+        --on-plum-soft: #c9b6e0;
+        --shadow: 0 18px 40px rgba(38, 16, 58, 0.16);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #150a21;
+          --bg-soft: #1d1030;
+          --surface: #211233;
+          --surface-2: #2a1742;
+          --ink: #f0e8f7;
+          --ink-soft: #c8b4de;
+          --ink-faint: #9d86b8;
+          --line: #3d2658;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
+        font-size: 16px;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      .decol { font-family: "Kaisei Decol", "Hina Mincho", serif; }
+      .hina { font-family: "Hina Mincho", "Kaisei Decol", serif; }
+      .nowrap { white-space: nowrap; }
+      /* product names: keep on a single line wherever they appear */
+      .pname { white-space: nowrap; }
+      .h-line { display: block; }
+
+      /* ---------- site header — not fixed, scrolls away ----------
+         Layout borrowed from the product hero composition: big title and
+         description on the left, the doll in a gold arch frame on the
+         right. The doll is the face of the site and keeps the Blythe
+         eye-change gimmick (blink + colour change + tap). */
+      .site-header {
+        position: static;
+        background:
+          radial-gradient(ellipse 60% 50% at 88% 0%, rgba(109, 58, 160, 0.5), transparent 65%),
+          radial-gradient(ellipse 50% 45% at 0% 100%, rgba(109, 58, 160, 0.32), transparent 60%),
+          linear-gradient(160deg, var(--plum) 0%, var(--plum-deep) 55%, var(--plum-black) 100%);
+        color: var(--on-plum);
+        border-bottom: 1px solid var(--line-dark);
+        position: relative;
+        overflow: hidden;
+      }
+      .site-header::before {
+        content: "";
+        position: absolute; inset: 0;
+        background-image: radial-gradient(rgba(217, 186, 119, 0.14) 1px, transparent 1.4px);
+        background-size: 34px 34px;
+        pointer-events: none;
+      }
+      .site-header-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 40px 20px 22px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+        position: relative;
+      }
+      .header-main {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+        gap: 44px;
+        align-items: center;
+      }
+      .header-eyebrow {
+        display: flex; align-items: center; gap: 12px;
+        color: var(--gold-bright);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.42em;
+        margin: 0 0 16px;
+      }
+      .header-eyebrow::after {
+        content: ""; height: 1px; width: 72px;
+        background: linear-gradient(90deg, var(--gold), transparent);
+      }
+      .header-title-row {
+        display: flex;
+        align-items: center;
+        gap: clamp(14px, 2.6vw, 22px);
+        margin: 0 0 18px;
+      }
+      .header-title {
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-weight: 500;
+        font-size: clamp(3rem, 8vw, 4.6rem);
+        line-height: 1.25;
+        letter-spacing: 0.16em;
+        margin: 0;
+        color: #fff;
+      }
+      .header-lede {
+        color: var(--on-plum-soft);
+        font-size: 1rem;
+        margin: 0 0 20px;
+        max-width: 30em;
+        text-wrap: balance;
+      }
+      .header-note {
+        display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        color: var(--gold-pale);
+        margin: 0;
+      }
+      .header-note .sep { color: var(--gold); letter-spacing: 0; }
+      /* header tile navigation — 3 icon tiles in a row, same tile spec
+         (radius / border / padding rhythm) as the page tiles below */
+      .site-nav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+      }
+      .nav-tile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+        padding: 18px 14px 15px;
+        background: rgba(253, 251, 254, 0.04);
+        border: 1px solid var(--line-dark);
+        border-radius: var(--radius);
+        text-decoration: none;
+        color: var(--on-plum);
+        transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+      }
+      .nav-tile:hover {
+        border-color: var(--gold);
+        background: rgba(139, 92, 199, 0.22);
+        color: #fff;
+        transform: translateY(-2px);
+      }
+      .nav-tile .icon {
+        width: 46px; height: 46px;
+        border-radius: 50%;
+        border: 1px solid var(--violet-pale);
+        background: rgba(139, 92, 199, 0.18);
+        color: var(--gold-bright);
+        display: grid; place-items: center;
+        flex: none;
+      }
+      .nav-tile .label {
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-size: 1.02rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        line-height: 1.4;
+      }
+      .nav-tile .sub {
+        font-size: 0.66rem;
+        letter-spacing: 0.32em;
+        color: var(--on-plum-soft);
+        line-height: 1.3;
+      }
+
+      /* ---------- hero / countdown ---------- */
+      .hero {
+        background:
+          radial-gradient(ellipse 60% 45% at 85% 0%, rgba(109, 58, 160, 0.5), transparent 65%),
+          radial-gradient(ellipse 50% 40% at 0% 100%, rgba(109, 58, 160, 0.35), transparent 60%),
+          linear-gradient(160deg, var(--plum) 0%, var(--plum-deep) 55%, var(--plum-black) 100%);
+        color: var(--on-plum);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero::before {
+        content: "";
+        position: absolute; inset: 0;
+        background-image: radial-gradient(rgba(217, 186, 119, 0.16) 1px, transparent 1.4px);
+        background-size: 34px 34px;
+        pointer-events: none;
+      }
+      .hero-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 52px 20px 64px;
+        position: relative;
+      }
+      .hero-inner > div { max-width: 780px; }
+      .hero-kicker {
+        display: flex; align-items: center; gap: 12px;
+        color: var(--gold-bright);
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.42em;
+        margin: 0 0 18px;
+      }
+      .hero-kicker::after {
+        content: ""; height: 1px; width: 72px;
+        background: linear-gradient(90deg, var(--gold), transparent);
+      }
+      .hero-status {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1px solid var(--gold);
+        color: var(--gold-pale);
+        border-radius: 999px;
+        padding: 4px 14px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        margin-bottom: 20px;
+      }
+      .hero-status .dot {
+        width: 8px; height: 8px; border-radius: 50%;
+        background: #e58bb1;
+        box-shadow: 0 0 0 4px rgba(229, 139, 177, 0.18);
+      }
+      .hero h1 {
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-weight: 500;
+        font-size: clamp(1.9rem, 5.2vw, 3.1rem);
+        line-height: 1.42;
+        letter-spacing: 0.06em;
+        margin: 0 0 10px;
+        text-wrap: balance;
+      }
+      .hero h1 .doll-name {
+        color: #fff;
+        white-space: nowrap;
+        letter-spacing: 0.03em;
+        font-size: clamp(1.05rem, 5.4vw, 2.4rem);
+        line-height: 1.35;
+      }
+      .hero-lede {
+        color: var(--on-plum-soft);
+        font-size: 0.98rem;
+        margin: 0 0 28px;
+        max-width: 34em;
+      }
+      .countdown { margin: 0 0 30px; }
+      .countdown-label {
+        font-size: 0.8rem;
+        letter-spacing: 0.3em;
+        color: var(--on-plum-soft);
+        margin: 0 0 8px;
+      }
+      .countdown-units { display: flex; gap: 10px; flex-wrap: wrap; }
+      .cd-unit {
+        background: rgba(18, 8, 29, 0.55);
+        border: 1px solid var(--line-dark);
+        border-radius: 10px;
+        min-width: 76px;
+        padding: 10px 8px 8px;
+        text-align: center;
+      }
+      .cd-unit.cd-days {
+        border-color: var(--gold);
+        background: rgba(184, 147, 74, 0.12);
+        min-width: 104px;
+      }
+      .cd-num {
+        font-family: "Hina Mincho", serif;
+        font-size: 2rem;
+        line-height: 1.1;
+        color: #fff;
+        font-variant-numeric: tabular-nums;
+      }
+      .cd-days .cd-num { font-size: 2.9rem; color: var(--gold-pale); }
+      .cd-cap { font-size: 0.68rem; letter-spacing: 0.28em; color: var(--on-plum-soft); }
+      .hero-facts {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1px;
+        background: var(--line-dark);
+        border: 1px solid var(--line-dark);
+        border-radius: 10px;
+        overflow: hidden;
+        margin: 0 0 30px;
+      }
+      .hero-fact { background: rgba(26, 11, 41, 0.88); padding: 12px 14px; }
+      .hero-fact dt {
+        font-size: 0.7rem; letter-spacing: 0.26em;
+        color: var(--gold-bright); margin: 0 0 4px;
+      }
+      .hero-fact dd { margin: 0; font-weight: 700; font-size: 0.98rem; line-height: 1.5; }
+      .hero-fact dd .sub { display: block; font-size: 0.78rem; font-weight: 500; color: var(--on-plum-soft); }
+      .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 10px 22px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+        border: 1px solid transparent;
+      }
+      .btn-gold { background: var(--gold); color: #241203; }
+      .btn-gold:hover { background: var(--gold-bright); }
+      .btn-ghost { border-color: var(--violet-pale); color: var(--on-plum); }
+      .btn-ghost:hover { background: rgba(139, 92, 199, 0.25); }
+      .hero-note { font-size: 0.78rem; color: var(--on-plum-soft); margin: 0; }
+      /* doll figure — the doll on her stage: a gold double-ring arch
+         frame with a rose crest, corner roses, a soft halo behind her,
+         scattered stars, lace scallops and a small display pedestal.
+         Decoration stays in the purple × gold register and never
+         touches the doll illustration or the eye-change swap. */
+      .doll-figure { position: relative; justify-self: center; width: min(330px, 100%); margin: 14px 0 4px; isolation: isolate; }
+      /* soft halo of light behind the doll */
+      .doll-halo {
+        position: absolute; z-index: 0;
+        inset: -9% -16% 4% -16%;
+        background:
+          radial-gradient(ellipse 52% 46% at 50% 40%, rgba(217, 186, 119, 0.30), rgba(217, 186, 119, 0.08) 52%, transparent 72%),
+          radial-gradient(ellipse 68% 60% at 50% 48%, rgba(139, 92, 199, 0.22), transparent 70%);
+        pointer-events: none;
+      }
+      /* ground shadow that seats the frame on its stage */
+      .doll-figure::after {
+        content: "";
+        position: absolute; z-index: 0;
+        left: 10%; right: 10%; bottom: 30px; height: 26px;
+        background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.5), transparent 68%);
+        pointer-events: none;
+      }
+      .doll-figure .frame {
+        position: relative; z-index: 1;
+        border: 1px solid var(--gold-bright);
+        border-radius: 999px 999px 12px 12px;
+        padding: 10px;
+        background: rgba(18, 8, 29, 0.4);
+        box-shadow: var(--shadow), inset 0 0 24px rgba(217, 186, 119, 0.07);
+      }
+      /* inner hairline — with the frame border and the outer outline
+         below, the arch reads as a proper double gold ring */
+      .doll-figure .frame::before {
+        content: "";
+        position: absolute; inset: 5px; z-index: 2;
+        border: 1px solid rgba(217, 186, 119, 0.5);
+        border-radius: 999px 999px 8px 8px;
+        pointer-events: none;
+      }
+      .doll-figure .frame::after {
+        content: "";
+        position: absolute; inset: -11px;
+        border: 1px solid rgba(217, 186, 119, 0.45);
+        border-radius: 999px 999px 16px 16px;
+        pointer-events: none;
+      }
+      .doll-figure img {
+        border-radius: 999px 999px 6px 6px;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
+        object-fit: cover;
+        object-position: center 18%;
+      }
+      /* lace scallops resting on the bottom edge of the portrait */
+      .lace-trim {
+        position: absolute; z-index: 2;
+        left: 11px; right: 11px; bottom: 10px; height: 9px;
+        background-image: radial-gradient(circle at 50% 0, rgba(243, 236, 250, 0.30) 5.5px, rgba(217, 186, 119, 0.35) 6.5px, transparent 7.5px);
+        background-size: 17px 9px;
+        background-repeat: repeat-x;
+        background-position: center top;
+        pointer-events: none;
+      }
+      /* ornaments pinned to the arch: rose crest on the apex, small
+         roses on the lower corners, flourishes curling at the base */
+      .orn { position: absolute; z-index: 4; display: grid; place-items: center; pointer-events: none; }
+      .orn-crest {
+        top: -17px; left: 50%; transform: translateX(-50%);
+        width: 40px; height: 40px; border-radius: 50%;
+        background: var(--plum-deep);
+        border: 1px solid var(--gold);
+        box-shadow: 0 0 0 3px rgba(26, 11, 41, 0.65), 0 4px 12px rgba(0, 0, 0, 0.35);
+        color: var(--gold-bright);
+      }
+      .orn-rose {
+        width: 27px; height: 27px; border-radius: 50%;
+        background: var(--plum-deep);
+        border: 1px solid rgba(217, 186, 119, 0.75);
+        color: var(--gold-bright);
+      }
+      .orn-rose-bl { bottom: 44px; left: -12px; }
+      .orn-rose-br { bottom: 44px; right: -12px; }
+      .orn-flourish { bottom: 34px; width: 34px; color: rgba(217, 186, 119, 0.65); z-index: 3; }
+      .orn-flourish-l { left: -24px; }
+      .orn-flourish-r { right: -24px; transform: scaleX(-1); }
+      /* small stars and dots scattered in the halo, kept quiet */
+      .sparkle { position: absolute; z-index: 0; color: var(--gold-bright); pointer-events: none; }
+      .sp-1 { top: 9%; left: -20px; width: 15px; opacity: 0.85; }
+      .sp-2 { top: 27%; right: -22px; width: 11px; opacity: 0.7; color: var(--violet-pale); }
+      .sp-3 { top: 52%; left: -24px; width: 10px; opacity: 0.6; }
+      .sp-4 { top: 3%; right: 14%; width: 9px; opacity: 0.75; }
+      .sp-5 { top: 64%; right: -18px; width: 13px; opacity: 0.55; }
+      .star-dot { position: absolute; z-index: 0; border-radius: 50%; background: var(--gold-bright); pointer-events: none; }
+      .sd-1 { top: 18%; left: -8px; width: 3px; height: 3px; opacity: 0.7; }
+      .sd-2 { top: 40%; right: -10px; width: 3px; height: 3px; opacity: 0.55; }
+      .sd-3 { top: 6%; left: 16%; width: 2.5px; height: 2.5px; opacity: 0.6; }
+      .sd-4 { top: 78%; left: -12px; width: 2.5px; height: 2.5px; opacity: 0.5; }
+      .sd-5 { top: 84%; right: -8px; width: 3px; height: 3px; opacity: 0.6; }
+      @media (prefers-reduced-motion: no-preference) {
+        .sparkle { animation: twinkle 5.5s ease-in-out infinite; }
+        .sp-2 { animation-duration: 7s; animation-delay: -2s; }
+        .sp-3 { animation-duration: 6.4s; animation-delay: -4s; }
+        .sp-5 { animation-duration: 7.6s; animation-delay: -1.2s; }
+        @keyframes twinkle {
+          0%, 100% { opacity: 0.35; }
+          50% { opacity: 0.9; }
+        }
+      }
+      /* display pedestal under the frame: gold rule + lace dots */
+      .doll-pedestal { position: relative; z-index: 1; margin: 22px auto 0; width: 80%; }
+      .doll-pedestal::before {
+        content: ""; display: block; height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(184, 147, 74, 0.55) 22%, var(--gold-bright) 50%, rgba(184, 147, 74, 0.55) 78%, transparent);
+      }
+      .doll-pedestal .ped-scallops {
+        height: 9px; margin-top: 5px;
+        background-image: radial-gradient(circle at 50% 0, rgba(217, 186, 119, 0.8) 2.2px, transparent 3.2px);
+        background-size: 16px 9px;
+        background-repeat: repeat-x;
+        background-position: center top;
+        opacity: 0.65;
+      }
+      .doll-pedestal .ped-diamond {
+        position: absolute; top: -4px; left: 50%; transform: translateX(-50%) rotate(45deg);
+        width: 7px; height: 7px;
+        background: var(--plum-deep);
+        border: 1px solid var(--gold-bright);
+      }
+      /* --- Blythe gimmick: eye-change by swapping the whole illustration ---
+         5 pre-rendered variants (4 eye colours + 1 closed-eyes) differ only
+         in the eye area; the swap happens while the closed image is shown. */
+      .doll-figure .frame { cursor: pointer; }
+      .doll-figure .frame:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 4px; }
+      .doll-figure figcaption {
+        text-align: center;
+        font-size: 0.72rem;
+        letter-spacing: 0.2em;
+        color: var(--on-plum-soft);
+        padding-top: 12px;
+      }
+      .butterfly {
+        position: absolute;
+        color: var(--gold-bright);
+        opacity: 0.9;
+        pointer-events: none;
+      }
+      .bf-1 { top: 6%; right: -14px; width: 44px; transform: rotate(14deg); }
+      .bf-2 { bottom: 27%; left: -26px; width: 56px; transform: rotate(-18deg); color: var(--violet-pale); z-index: 20; }
+      .bf-3 { top: 20%; left: -26px; width: 34px; transform: rotate(-8deg); opacity: 0.78; z-index: 20; }
+      .bf-4 { top: 56%; right: -24px; width: 25px; transform: rotate(20deg); color: var(--violet-pale); opacity: 0.82; z-index: 20; }
+      @media (prefers-reduced-motion: no-preference) {
+        .butterfly { animation: flutter 7s ease-in-out infinite; }
+        .bf-2 { animation-duration: 9s; animation-delay: -3s; }
+        .bf-3 { animation-duration: 8.2s; animation-delay: -1.6s; }
+        .bf-4 { animation-duration: 10.4s; animation-delay: -5.2s; }
+        @keyframes flutter {
+          0%, 100% { translate: 0 0; }
+          50% { translate: 0 -10px; }
+        }
+      }
+      .lace-edge {
+        height: 14px;
+        background:
+          radial-gradient(circle at 50% 0, var(--plum-black) 9px, transparent 10px);
+        background-size: 28px 14px;
+        background-repeat: repeat-x;
+        background-color: var(--bg);
+      }
+
+      /* ---------- sections ---------- */
+      [id] { scroll-margin-top: 16px; }
+      .section { max-width: 1120px; margin: 0 auto; padding: 56px 20px 8px; }
+      .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 8px; flex-wrap: wrap; }
+      .section-head .orn { color: var(--rose); flex: none; align-self: center; }
+      .section-head h2 {
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-weight: 500;
+        font-size: clamp(1.5rem, 3.4vw, 2rem);
+        letter-spacing: 0.14em;
+        margin: 0;
+      }
+      .section-head .en {
+        font-size: 0.7rem; letter-spacing: 0.4em;
+        color: var(--ink-faint);
+      }
+      .section-head::after {
+        content: ""; flex: 1; min-width: 40px; height: 1px;
+        background: linear-gradient(90deg, var(--gold), var(--line) 70%, transparent);
+        align-self: center;
+      }
+      .section-lede { color: var(--ink-soft); margin: 0 0 26px; max-width: 44em; font-size: 0.95rem; }
+
+      /* tiles — unified tile system */
+      .tiles, .cal-tiles, .guide-tiles, .about-tiles {
+        display: grid;
+        gap: 14px;
+      }
+      .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .cal-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .guide-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .about-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .tile, .cal-tile, .guide-tile, .about-tile {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 20px 18px 18px;
+        display: flex; flex-direction: column; gap: 8px;
+        position: relative;
+      }
+      a.tile { min-height: 176px; }
+      a.tile { text-decoration: none; transition: border-color 0.2s ease, transform 0.2s ease; }
+      a.tile:hover { border-color: var(--violet-bright); transform: translateY(-2px); }
+      .tile .num, .guide-tile .num {
+        position: absolute; top: 12px; right: 16px;
+        font-family: "Hina Mincho", serif;
+        color: var(--gold);
+        font-size: 0.95rem;
+        letter-spacing: 0.1em;
+      }
+      .tile .icon {
+        width: 46px; height: 46px;
+        border-radius: 50%;
+        border: 1px solid var(--violet-pale);
+        background: var(--surface-2);
+        color: var(--violet);
+        display: grid; place-items: center;
+      }
+      .tile h3, .cal-tile h3, .guide-tile h3, .about-tile h3 {
+        font-family: "Kaisei Decol", serif;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        margin: 4px 0 0;
+        line-height: 1.5;
+        text-wrap: balance;
+      }
+      .tile h3 { font-size: 1.12rem; letter-spacing: 0.1em; }
+      .cal-tile h3 { font-size: 1rem; letter-spacing: 0.03em; text-wrap: wrap; }
+      .guide-tile h3 { font-size: 1rem; font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; letter-spacing: 0.04em; }
+      .about-tile h3 { font-size: 0.95rem; font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; letter-spacing: 0.08em; }
+      .tile p, .cal-tile p, .guide-tile p, .about-tile p { margin: 0; font-size: 0.84rem; color: var(--ink-soft); line-height: 1.65; }
+      .tile .go { margin-top: auto; padding-top: 8px; font-size: 0.78rem; font-weight: 700; color: var(--violet); letter-spacing: 0.1em; }
+
+      /* calendar tiles */
+      .cal-tile-top {
+        display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 12px; margin-bottom: 4px;
+      }
+      .cal-date .md {
+        font-family: "Hina Mincho", serif;
+        font-size: 1.9rem; line-height: 1.1; color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      .cal-date .dow { font-size: 0.72rem; letter-spacing: 0.2em; color: var(--ink-faint); }
+      .cal-meta { list-style: none; margin: 2px 0 0; padding: 0; display: flex; flex-direction: column; gap: 5px; font-size: 0.82rem; color: var(--ink-soft); }
+      .cal-meta li { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px dashed var(--line); padding-bottom: 5px; }
+      .cal-meta li:last-child { border-bottom: none; padding-bottom: 0; }
+      .cal-meta b { color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+      .pill {
+        display: inline-flex; align-items: center; flex: none;
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
+        border-radius: 999px; padding: 4px 12px; white-space: nowrap;
+      }
+      .pill-live { background: var(--rose); color: #fff; }
+      .pill-done { background: var(--surface-2); color: var(--ink-soft); border: 1px solid var(--line); }
+      .pill-past { background: transparent; color: var(--ink-faint); border: 1px dashed var(--line); }
+      .cal-more { text-align: right; margin: 14px 0 0; }
+      .cal-more a { font-size: 0.86rem; font-weight: 700; color: var(--violet); text-decoration: none; }
+      .cal-more a:hover { text-decoration: underline; }
+      .cal-actions { margin-top: auto; padding-top: 14px; }
+      .cal-link {
+        display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+        width: 100%;
+        padding: 10px 14px;
+        border-radius: 999px;
+        font-size: 0.84rem; font-weight: 700; letter-spacing: 0.06em;
+        text-decoration: none;
+        border: 1px solid transparent;
+        text-align: center;
+        line-height: 1.4;
+      }
+      .cal-link .ext { font-size: 0.9em; line-height: 1; }
+      .cal-link-live { background: var(--violet); color: #fff; border-color: var(--violet); }
+      .cal-link-live:hover { background: var(--violet-bright); border-color: var(--violet-bright); }
+      .cal-link-open { background: var(--surface); color: var(--violet); border-color: var(--violet); }
+      .cal-link-open:hover { background: var(--surface-2); }
+      .cal-link-ended { background: var(--surface-2); color: var(--ink-faint); border-color: var(--line); }
+      .cal-link-ended:hover { color: var(--ink-soft); border-color: var(--ink-faint); }
+
+      /* market band */
+      .market-band {
+        margin-top: 56px;
+        background:
+          radial-gradient(ellipse 55% 60% at 100% 0%, rgba(109, 58, 160, 0.45), transparent 60%),
+          linear-gradient(150deg, var(--plum) 0%, var(--plum-black) 90%);
+        color: var(--on-plum);
+      }
+      .market-band .section { padding-bottom: 56px; }
+      .market-band .section-lede { color: var(--on-plum-soft); }
+      .market-band .section-head .en { color: var(--on-plum-soft); }
+      .market-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .market-card {
+        background: rgba(253, 251, 254, 0.04);
+        border: 1px solid var(--line-dark);
+        border-radius: var(--radius);
+        padding: 20px;
+        display: flex; flex-direction: column;
+      }
+      /* official link button — same pill format as the calendar
+         tiles (.cal-link), recoloured for the dark market band */
+      .market-actions { margin-top: auto; padding-top: 16px; }
+      .market-link {
+        display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+        width: 100%;
+        padding: 10px 14px;
+        border-radius: 999px;
+        font-size: 0.84rem; font-weight: 700; letter-spacing: 0.06em;
+        text-decoration: none;
+        text-align: center;
+        line-height: 1.4;
+        background: rgba(184, 147, 74, 0.1);
+        color: var(--gold-pale);
+        border: 1px solid var(--gold);
+      }
+      .market-link .ext { font-size: 0.9em; line-height: 1; }
+      .market-link:hover { background: rgba(184, 147, 74, 0.24); color: #fff; border-color: var(--gold-bright); }
+      .market-card h3 {
+        font-family: "Kaisei Decol", serif;
+        font-weight: 500; font-size: 1.08rem; letter-spacing: 0.03em;
+        margin: 0 0 14px; line-height: 1.5;
+        white-space: nowrap;
+      }
+      .price-flow { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+      .price-label { font-size: 0.7rem; letter-spacing: 0.22em; color: var(--on-plum-soft); display: block; }
+      .price-list { font-size: 1rem; color: var(--on-plum-soft); font-variant-numeric: tabular-nums; }
+      .price-arrow { color: var(--gold-bright); font-family: "Hina Mincho", serif; }
+      .price-sold {
+        font-family: "Hina Mincho", serif;
+        font-size: 1.7rem; color: #fff; line-height: 1.2;
+        font-variant-numeric: tabular-nums;
+      }
+      .ratio {
+        display: inline-block;
+        border: 1px solid var(--gold);
+        color: var(--gold-pale);
+        border-radius: 999px;
+        font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em;
+        padding: 2px 10px;
+      }
+      .market-meta { font-size: 0.78rem; color: var(--on-plum-soft); margin: 12px 0 0; line-height: 1.65; }
+      .market-note { font-size: 0.8rem; color: var(--on-plum-soft); margin: 20px 0 0; }
+
+      /* guide tiles — number as a thin gold-ring circle (no fill) with
+         Roman numerals in a light gold serif, matched to the decorative
+         Mincho atmosphere of the tiles */
+      .guide-tile .pt-num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px; height: 38px;
+        flex: none;
+        border-radius: 50%;
+        background: transparent;
+        border: 1.5px solid var(--gold);
+        box-shadow: none;
+        color: var(--gold);
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-size: 0.92rem;
+        font-weight: 400;
+        line-height: 1;
+        letter-spacing: 0.04em;
+      }
+      .guide-banner {
+        margin-top: 14px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 22px 24px;
+        display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+      }
+      .guide-banner .rose-big { color: var(--rose); flex: none; }
+      .guide-banner .catch {
+        font-family: "Hina Mincho", serif;
+        font-size: 1.3rem;
+        letter-spacing: 0.1em;
+        line-height: 1.6;
+        margin: 0;
+      }
+      .guide-banner p { margin: 0; font-size: 0.84rem; color: var(--ink-soft); flex: 1; min-width: 220px; }
+      .guide-banner .btn { flex: none; }
+
+      /* ---------- guide full body ---------- */
+      .guide-evidence {
+        background: var(--surface); border: 1px solid var(--gold); border-radius: var(--radius);
+        padding: 18px 20px; margin-bottom: 10px;
+      }
+      .guide-evidence h3 { margin: 0 0 6px; font-size: 0.95rem; font-weight: 900; letter-spacing: 0.06em; }
+      .guide-evidence p { margin: 0; font-size: 0.84rem; color: var(--ink-soft); line-height: 1.7; }
+      /* guide table of contents — tile index at the top of the guide
+         page; same purple x gold tile spec as .guide-tile, with the
+         chapter number as a thin gold-ring circle (Roman numerals) */
+      .guide-toc { margin: 0 0 28px; }
+      .guide-toc-label {
+        display: flex; align-items: center; gap: 12px;
+        font-size: 0.78rem; font-weight: 700; letter-spacing: 0.34em;
+        color: var(--ink); margin: 0 0 12px;
+      }
+      .guide-toc-label .en { font-size: 0.66rem; letter-spacing: 0.4em; color: var(--ink-faint); font-weight: 700; }
+      .guide-toc-label::after {
+        content: ""; flex: 1; height: 1px;
+        background: linear-gradient(90deg, var(--gold), var(--line) 70%, transparent);
+      }
+      .guide-toc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+      .toc-tile {
+        display: flex; align-items: center; gap: 13px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 15px 16px;
+        text-decoration: none;
+        color: var(--ink);
+        transition: border-color 0.2s ease, transform 0.2s ease;
+      }
+      .toc-tile:hover { border-color: var(--gold); transform: translateY(-2px); }
+      .toc-tile:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+      .toc-tile .pt-num {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 38px; height: 38px; flex: none;
+        border-radius: 50%;
+        background: transparent;
+        border: 1.5px solid var(--gold);
+        color: var(--gold);
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-size: 0.88rem; font-weight: 400; line-height: 1; letter-spacing: 0.03em;
+      }
+      .toc-tile .toc-title {
+        font-size: 0.92rem; font-weight: 900; letter-spacing: 0.03em;
+        line-height: 1.55; text-wrap: balance;
+      }
+      @media (max-width: 900px) { .guide-toc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (max-width: 560px) { .guide-toc-grid { grid-template-columns: 1fr; } .toc-tile { padding: 13px 15px; } }
+      .guide-chapter { margin-top: 40px; }
+      .guide-chapter-head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+      .guide-chapter-head .pt-num {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 44px; height: 44px; flex: none; border-radius: 50%;
+        border: 1.5px solid var(--gold); color: var(--gold);
+        font-family: "Kaisei Decol", "Hina Mincho", serif; font-size: 1rem; line-height: 1;
+      }
+      .guide-chapter-head h2 {
+        font-family: "Kaisei Decol", "Hina Mincho", serif; font-weight: 500;
+        font-size: clamp(1.25rem, 3vw, 1.6rem); letter-spacing: 0.08em; margin: 0; line-height: 1.4;
+      }
+      .guide-chapter-lede { color: var(--ink-soft); font-size: 0.9rem; margin: 0 0 16px; max-width: 46em; }
+      .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+      .fact-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 18px; display: flex; flex-direction: column; gap: 8px;
+      }
+      .fact-card h3 { margin: 0; font-size: 0.98rem; font-weight: 900; letter-spacing: 0.04em; line-height: 1.5; }
+      .fact-card p, .fact-card li { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.7; }
+      .fact-card p { margin: 0; }
+      .fact-card ul { margin: 0; padding-left: 1.15em; }
+      .fact-card .genuine { color: var(--ink); }
+      .fact-card .src { margin-top: auto; padding-top: 8px; font-size: 0.72rem; color: var(--ink-faint); line-height: 1.6; border-top: 1px dashed var(--line); }
+      .fact-card .src a { color: var(--violet); text-decoration: none; overflow-wrap: anywhere; }
+      .fact-card .src a:hover { text-decoration: underline; }
+      .tag-note {
+        display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+        border: 1px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 1px 9px;
+      }
+      .tag-warn {
+        display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+        border: 1px solid var(--rose); color: var(--rose); border-radius: 999px; padding: 1px 9px;
+      }
+      .myth-list { display: flex; flex-direction: column; gap: 14px; }
+      .myth-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px;
+      }
+      .myth-card h3 { margin: 0 0 6px; font-size: 0.98rem; font-weight: 900; line-height: 1.55; }
+      .myth-card p { margin: 0; font-size: 0.84rem; color: var(--ink-soft); line-height: 1.7; }
+      .myth-card .src { margin-top: 8px; font-size: 0.72rem; color: var(--ink-faint); }
+      .myth-card .src a { color: var(--violet); text-decoration: none; overflow-wrap: anywhere; }
+      .guide-sources { margin-top: 40px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+      .guide-sources h2 { font-family: "Kaisei Decol", serif; font-weight: 500; letter-spacing: 0.08em; font-size: 1.15rem; margin: 0 0 10px; }
+      .guide-sources ul { margin: 0; padding-left: 1.2em; font-size: 0.8rem; color: var(--ink-soft); line-height: 1.8; }
+      .guide-sources a { color: var(--violet); overflow-wrap: anywhere; }
+      @media (max-width: 700px) { .guide-grid { grid-template-columns: 1fr; } }
+      /* schematic diagrams — original structural illustrations, not
+         likenesses of any specific release; purple × gold register */
+      .diagram-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
+      @media (max-width: 700px) { .diagram-row { grid-template-columns: 1fr; } }
+      .diagram {
+        margin: 0; background: var(--surface); border: 1px solid var(--gold); border-radius: var(--radius);
+        padding: 16px 16px 12px; display: flex; flex-direction: column; gap: 8px;
+      }
+      .diagram svg { width: 100%; height: auto; display: block; }
+      .diagram figcaption { font-size: 0.78rem; color: var(--ink-soft); line-height: 1.65; }
+      .diagram figcaption b { color: var(--ink); }
+      .diagram .d-title { font-size: 0.88rem; font-weight: 900; letter-spacing: 0.05em; margin: 0; }
+      .diagram text { font-family: "Zen Kaku Gothic New", sans-serif; }
+
+      /* about strip + footer */
+      .about-strip {
+        margin-top: 56px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: var(--bg-soft);
+      }
+      .about-strip .section { padding-top: 34px; padding-bottom: 40px; }
+      footer {
+        background: var(--plum-black);
+        color: var(--on-plum-soft);
+        margin-top: 0;
+      }
+      .footer-inner {
+        max-width: 1120px; margin: 0 auto;
+        padding: 34px 20px 40px;
+        display: flex; gap: 18px; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      }
+      .footer-brand {
+        font-family: "Kaisei Decol", serif;
+        color: var(--on-plum);
+        letter-spacing: 0.22em; font-size: 1.05rem;
+      }
+      .footer-inner p { margin: 0; font-size: 0.74rem; max-width: 46em; line-height: 1.7; }
+      .footer-links { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .footer-links a {
+        display: inline-flex; align-items: center;
+        padding: 6px 14px;
+        font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em;
+        color: var(--on-plum);
+        text-decoration: none;
+        border: 1px solid var(--line-dark);
+        border-radius: 999px;
+      }
+      .footer-links a:hover { border-color: var(--gold); color: var(--gold-pale); }
+      /* language switch slot — bilingual-ready: the EN side is a
+         placeholder until the English pages exist, shown greyed out
+         with a "preparing" tag instead of a working link */
+      .lang-switch {
+        display: inline-flex; align-items: center; gap: 10px;
+        border: 1px solid var(--line-dark);
+        border-radius: 999px;
+        padding: 6px 16px;
+        font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em;
+        line-height: 1.5;
+      }
+      .lang-current { color: var(--gold-pale); }
+      .lang-sep { color: var(--line-dark); font-weight: 400; }
+      .lang-soon {
+        display: inline-flex; align-items: center; gap: 7px;
+        color: #8f7cab;
+      }
+      .lang-soon-tag {
+        font-size: 0.62rem; font-weight: 700; letter-spacing: 0.14em;
+        border: 1px solid var(--line-dark);
+        border-radius: 999px;
+        padding: 1px 7px;
+        color: #8f7cab;
+        white-space: nowrap;
+      }
+
+
+      /* ---------- sub pages (separate views) ---------- */
+      .page { display: none; }
+      .page.active { display: block; }
+      .site-header.is-hidden { display: none; }
+      .page-topbar { max-width: 1120px; margin: 0 auto; padding: 28px 20px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+      .back-link { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--violet); font-weight: 700; font-size: .86rem; letter-spacing: .08em; text-decoration: none; }
+      .back-link:hover { border-color: var(--violet-bright); background: var(--surface-2); }
+      .page-crumb { font-size: .7rem; letter-spacing: .38em; color: var(--ink-faint); font-weight: 700; }
+      .market-band .back-link { background: rgba(253,251,254,.06); border-color: var(--line-dark); color: var(--on-plum); }
+      .market-band .page-crumb { color: var(--on-plum-soft); }
+      .page .section { padding-top: 28px; }
+
+      /* sub-page header: tile-style heading + compact tile nav.
+         Replaces the big brand header on sub pages so arriving on a
+         sub page never looks like a return to the top page. */
+      .sub-header { max-width: 1120px; margin: 0 auto; padding: 22px 20px 0; }
+      .sub-header-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+      .sub-tile-head {
+        display: flex; align-items: center; gap: 18px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 20px 22px;
+      }
+      .sub-tile-icon {
+        width: 58px; height: 58px; flex: none;
+        border-radius: 50%;
+        border: 1px solid var(--violet-pale);
+        background: var(--surface-2);
+        color: var(--violet);
+        display: grid; place-items: center;
+      }
+      .sub-tile-title {
+        font-family: "Kaisei Decol", "Hina Mincho", serif;
+        font-weight: 500; font-size: clamp(1.45rem, 4vw, 1.9rem);
+        letter-spacing: 0.1em; line-height: 1.3; margin: 0;
+      }
+      .sub-tile-en { margin: 2px 0 0; font-size: 0.68rem; letter-spacing: 0.38em; color: var(--ink-faint); font-weight: 700; }
+      .sub-tile-desc { margin: 4px 0 0; font-size: 0.84rem; color: var(--ink-soft); line-height: 1.6; }
+      .sub-nav { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 12px; }
+      .sub-nav-tile {
+        display: flex; align-items: center; justify-content: center; gap: 9px;
+        padding: 11px 10px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        text-decoration: none; color: var(--ink-soft);
+        font-weight: 700; font-size: 0.88rem; letter-spacing: 0.04em;
+        text-align: center;
+        transition: border-color .2s ease, background .2s ease, color .2s ease;
+      }
+      .sub-nav-tile .sub-nav-icon { width: 30px; height: 30px; flex: none; border-radius: 50%; border: 1px solid var(--line); background: var(--surface-2); color: var(--violet); display: grid; place-items: center; }
+      .sub-nav-tile:hover { border-color: var(--violet-bright); color: var(--violet); }
+      .sub-nav-tile.is-active {
+        background: var(--violet); border-color: var(--violet); color: #fff;
+        box-shadow: 0 8px 20px rgba(109,58,160,.28);
+      }
+      .sub-nav-tile.is-active .sub-nav-icon { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.35); color: #fff; }
+      @media (max-width: 560px) {
+        .sub-header { padding: 16px 16px 0; }
+        .sub-tile-head { padding: 16px; gap: 14px; }
+        .sub-tile-icon { width: 48px; height: 48px; }
+        .sub-tile-icon svg { width: 26px; height: 26px; }
+        .sub-nav { gap: 8px; }
+        .sub-nav-tile { flex-direction: column; gap: 6px; padding: 10px 4px 9px; font-size: 0.78rem; letter-spacing: 0; }
+        .sub-tile-desc { display: none; }
+      }
+
+      /* ---------- responsive ---------- */
+      @media (max-width: 900px) {
+        .header-main { grid-template-columns: 1fr; gap: 30px; }
+        .doll-figure { width: min(250px, 72vw); }
+        .orn-flourish-l { left: -14px; }
+        .orn-flourish-r { right: -14px; }
+        .sp-1 { left: -12px; }
+        .sp-2 { right: -13px; }
+        .sp-3 { left: -14px; }
+        .sp-5 { right: -11px; }
+        .bf-1 { right: -8px; }
+        .bf-2 { left: -20px; }
+        .bf-3 { left: -13px; }
+        .bf-4 { right: -10px; }
+        .hero-inner { padding-top: 40px; }
+        .cal-tile h3 { font-size: clamp(0.8rem, 2.2vw, 0.94rem); letter-spacing: 0.02em; }
+        .market-card h3 { font-size: 1.02rem; }
+        .guide-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .cal-tiles, .about-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .market-grid { grid-template-columns: 1fr; }
+        .guide-banner .catch { white-space: normal; }
+      }
+      @media (max-width: 560px) {
+        .site-header-inner { padding: 28px 16px 16px; gap: 22px; }
+        .header-title { letter-spacing: 0.1em; }
+        .header-eyebrow { letter-spacing: 0.3em; }
+        .site-nav { gap: 8px; }
+        .nav-tile { padding: 13px 6px 11px; gap: 6px; }
+        .nav-tile .icon { width: 38px; height: 38px; }
+        .nav-tile .icon svg { width: 21px; height: 21px; }
+        .nav-tile .label { font-size: 0.8rem; letter-spacing: 0.02em; }
+        .nav-tile .sub { font-size: 0.56rem; letter-spacing: 0.18em; }
+        .tiles { grid-template-columns: 1fr; }
+        .hero-inner { padding-left: 16px; padding-right: 16px; }
+        .hero-facts { grid-template-columns: 1fr; }
+        .cd-unit { min-width: 62px; }
+        .cd-unit.cd-days { min-width: 88px; }
+        .section { padding-left: 16px; padding-right: 16px; }
+        .cal-tiles, .about-tiles { grid-template-columns: 1fr; }
+        .guide-banner { flex-direction: column; align-items: flex-start; }
+      }
+      @media (max-width: 380px) {
+        .tiles, .guide-tiles { grid-template-columns: 1fr; }
+        .nav-tile .label { font-size: 0.72rem; letter-spacing: 0; }
+        .nav-tile .sub { letter-spacing: 0.12em; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- SVG motifs: generic rose / butterfly / icons -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="ic-rose" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M24 8c5 0 9 3.6 9 8.4 0 1.2-.3 2.4-.8 3.4C31 17 28.6 15.4 25.7 15.4c-3.9 0-7 3-7 6.7 0 3.4 2.7 6.2 6.1 6.6-1 .7-2.3 1.1-3.6 1.1-4.9 0-8.9-4-8.9-9C12.3 14.3 17.5 8 24 8Z"/>
+            <path d="M24 20.5c2.2 0 4 1.7 4 3.8s-1.8 3.8-4 3.8-4-1.7-4-3.8 1.8-3.8 4-3.8Z"/>
+            <path d="M24 31v8M24 35c-3.4.3-6-1.2-7.4-4M24 37c3-.2 5.3-1.7 6.4-4.4"/>
+          </g>
+        </symbol>
+        <symbol id="ic-butterfly" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 22C18 10 8 6 5.5 11 3.4 15.4 8.6 21.4 22 23 8 24.5 5 31 8 35c2.6 3.4 10.6.7 15-6"/>
+            <path d="M25 22c5-12 15-16 17.5-11C44.6 15.4 39.4 21.4 26 23c13.4 1.5 16.4 8 13.5 12-2.6 3.4-10.6.7-15-6"/>
+            <path d="M24 18v16M24 18c-1.5-3-4-4.6-6.5-5M24 18c1.5-3 4-4.6 6.5-5"/>
+          </g>
+        </symbol>
+        <symbol id="ic-cal" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <rect x="8" y="11" width="32" height="29" rx="3"/>
+            <path d="M8 20h32M16 7v8M32 7v8"/>
+            <path d="M15 28h6M15 34h11M28 28h5"/>
+          </g>
+        </symbol>
+        <symbol id="ic-chart" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 39h31M12 39V9"/>
+            <path d="M16 31l7-8 5 4 8-11"/>
+            <path d="M30 16h6v6"/>
+          </g>
+        </symbol>
+        <symbol id="ic-eye" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 24c5.5-8.5 12.5-13 20-13s14.5 4.5 20 13c-5.5 8.5-12.5 13-20 13S9.5 32.5 4 24Z"/>
+            <circle cx="24" cy="24" r="6.5"/>
+          </g>
+        </symbol>
+        <symbol id="ic-book" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 8h22a6 6 0 0 1 6 6v26H16a6 6 0 0 1-6-6V8Z"/>
+            <path d="M10 34a6 6 0 0 1 6-6h22M17 15h13M17 21h9"/>
+          </g>
+        </symbol>
+        <symbol id="ic-sparkle" viewBox="0 0 48 48">
+          <path d="M24 3c1.2 10.8 4.4 15.6 8.2 18.6 2 1.6 7.6 2.4 12.8 2.4-5.2 0-10.8.8-12.8 2.4C28.4 29.4 25.2 34.2 24 45c-1.2-10.8-4.4-15.6-8.2-18.6C13.8 24.8 8.2 24 3 24c5.2 0 10.8-.8 12.8-2.4C19.6 18.6 22.8 13.8 24 3Z" fill="currentColor"/>
+        </symbol>
+        <symbol id="ic-flourish" viewBox="0 0 48 48">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 42c10 0 16-3.4 19.4-9.2C28 28.4 27.4 24 23.8 22.6c-3-.9-5.8 1-5.6 3.6.2 2.2 2.4 3.4 4.4 2.6"/>
+            <path d="M6 42c0-10 3.4-16 9.2-19.4"/>
+            <circle cx="10" cy="10" r="1.6" fill="currentColor" stroke="none"/>
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+
+    <header class="site-header" id="siteHeader">
+      <div class="site-header-inner">
+        <div class="header-main">
+          <div class="header-text">
+            <p class="header-eyebrow">DOLLZUKAN.COM</p>
+            <div class="header-title-row">
+              <p class="header-title">ドール図鑑</p>
+            </div>
+            <p class="header-lede">ブライスを中心に、抽選・予約の締切と売却相場を記録する図鑑です。締切は短く、気づいたときには終わっていることも多いため、一つひとつの情報を集約し、発信しています。</p>
+            <p class="header-note"><span>締切は毎日確認</span><span class="sep">／</span><span>相場は週1回記録</span></p>
+          </div>
+
+          <figure class="doll-figure">
+            <div class="doll-halo" aria-hidden="true"></div>
+            <svg class="sparkle sp-1" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-sparkle"/></svg>
+            <svg class="sparkle sp-2" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-sparkle"/></svg>
+            <svg class="sparkle sp-3" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-sparkle"/></svg>
+            <svg class="sparkle sp-4" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-sparkle"/></svg>
+            <svg class="sparkle sp-5" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-sparkle"/></svg>
+            <span class="star-dot sd-1" aria-hidden="true"></span>
+            <span class="star-dot sd-2" aria-hidden="true"></span>
+            <span class="star-dot sd-3" aria-hidden="true"></span>
+            <span class="star-dot sd-4" aria-hidden="true"></span>
+            <span class="star-dot sd-5" aria-hidden="true"></span>
+            <svg class="butterfly bf-1" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-butterfly"/></svg>
+            <svg class="butterfly bf-2" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-butterfly"/></svg>
+            <svg class="butterfly bf-3" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-butterfly"/></svg>
+            <svg class="butterfly bf-4" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-butterfly"/></svg>
+            <span class="orn orn-crest" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 48 48"><use href="#ic-rose"/></svg></span>
+            <span class="orn orn-rose orn-rose-bl" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 48 48"><use href="#ic-rose"/></svg></span>
+            <span class="orn orn-rose orn-rose-br" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 48 48"><use href="#ic-rose"/></svg></span>
+            <svg class="orn orn-flourish orn-flourish-l" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-flourish"/></svg>
+            <svg class="orn orn-flourish orn-flourish-r" viewBox="0 0 48 48" aria-hidden="true"><use href="#ic-flourish"/></svg>
+            <div class="frame" id="dollFrame" role="button" tabindex="0" aria-label="ドールのイラスト">
+              <img id="dollImg" src="img/doll-purple.webp" alt="正面を向いた、シルバー色の長い髪と深い紫のドレスのドールのイラスト" width="1280" height="1920" />
+              <span class="lace-trim" aria-hidden="true"></span>
+            </div>
+            <div class="doll-pedestal" aria-hidden="true"><span class="ped-diamond"></span><span class="ped-scallops" style="display:block"></span></div>
+          </figure>
+        </div>
+        <nav class="site-nav" aria-label="サイト内メニュー">
+          <a class="nav-tile" href="#/calendar" data-route="calendar">
+            <span class="icon"><svg width="26" height="26"><use href="#ic-cal"/></svg></span>
+            <span class="label">締切カレンダー</span>
+            <span class="sub">DEADLINES</span>
+          </a>
+          <a class="nav-tile" href="#/market" data-route="market">
+            <span class="icon"><svg width="26" height="26"><use href="#ic-chart"/></svg></span>
+            <span class="label">相場記録</span>
+            <span class="sub">MARKET LOG</span>
+          </a>
+          <a class="nav-tile" href="#/guide" data-route="guide">
+            <span class="icon"><svg width="26" height="26"><use href="#ic-eye"/></svg></span>
+            <span class="label">見分けガイド</span>
+            <span class="sub">AUTHENTICITY</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <div class="page active" id="page-home" data-page="home">
+      <!-- ===== Hero: next deadline / release ===== -->
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <p class="hero-kicker">次の発売</p>
+            <span class="hero-status"><span class="dot"></span>予約受付中</span>
+            <h1>ネオブライス<br /><span class="doll-name">「カワイイ ショウワ シェリー」</span></h1>
+            <p class="hero-lede">予約は上限数に達し次第終了します。締切日時が決まっているのではなく、数量で終了するタイプなので、見つけたらすぐに申し込むのが安全です。</p>
+
+            <div class="countdown" aria-label="発売日までのカウントダウン">
+              <p class="countdown-label">発売日まで あと</p>
+              <div class="countdown-units">
+                <div class="cd-unit cd-days"><div class="cd-num" id="cd-days">–</div><div class="cd-cap">日</div></div>
+                <div class="cd-unit"><div class="cd-num" id="cd-hours">–</div><div class="cd-cap">時間</div></div>
+                <div class="cd-unit"><div class="cd-num" id="cd-mins">–</div><div class="cd-cap">分</div></div>
+                <div class="cd-unit"><div class="cd-num" id="cd-secs">–</div><div class="cd-cap">秒</div></div>
+              </div>
+            </div>
+
+            <dl class="hero-facts">
+              <div class="hero-fact">
+                <dt>発売日</dt>
+                <dd><span class="nowrap">12月18日（金）</span><span class="sub">2026年</span></dd>
+              </div>
+              <div class="hero-fact">
+                <dt>価格</dt>
+                <dd><span class="nowrap">24,800円</span><span class="sub">税込</span></dd>
+              </div>
+              <div class="hero-fact">
+                <dt>終了条件</dt>
+                <dd>上限数に達し<span class="nowrap">次第終了</span><span class="sub">オンライン予約</span></dd>
+              </div>
+            </dl>
+
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="#/calendar">締切カレンダーを見る</a>
+              <a class="btn btn-ghost" href="#/market">今週の相場記録</a>
+            </div>
+            <p class="hero-note">最終確認：2026年11月28日 ／ 出典：公式オンラインショップ</p>
+          </div>
+        </div>
+      </section>
+      <div class="lace-edge" aria-hidden="true"></div>
+      </div><!-- /page-home -->
+
+      <!-- ===== Deadline calendar page ===== -->
+      <div class="page" id="page-calendar" data-page="calendar">
+        <div class="sub-header">
+          <div class="sub-header-top"><a class="back-link" href="#/">← トップへ戻る</a><span class="page-crumb">DEADLINES</span></div>
+          <div class="sub-tile-head">
+            <span class="sub-tile-icon"><svg width="30" height="30" aria-hidden="true"><use href="#ic-cal"/></svg></span>
+            <div>
+              <h1 class="sub-tile-title">締切カレンダー</h1>
+              <p class="sub-tile-en">DEADLINES</p>
+              <p class="sub-tile-desc">抽選・予約・発売の締切をまとめたページです</p>
+            </div>
+          </div>
+          <nav class="sub-nav" aria-label="ページ移動">
+            <a class="sub-nav-tile is-active" href="#/calendar" aria-current="page"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-cal"/></svg></span>締切カレンダー</a>
+            <a class="sub-nav-tile" href="#/market"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-chart"/></svg></span>相場記録</a>
+            <a class="sub-nav-tile" href="#/guide"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-eye"/></svg></span>見分けガイド</a>
+          </nav>
+        </div>
+      <!-- ===== Deadline calendar preview ===== -->
+      <section class="section" id="calendar">
+        <p class="section-lede">直近の予定と、記録として残した終了分。各件に終了条件の種別と最終確認日を付け、各タイルから公式の購入・抽選ページへ移動できます。</p>
+
+        <div class="cal-tiles">
+          <article class="cal-tile">
+            <div class="cal-tile-top">
+              <div class="cal-date"><div class="md">12/18</div><div class="dow">金曜日</div></div>
+              <span class="pill pill-live">受付中</span>
+            </div>
+            <h3><span class="h-line">ネオブライス</span><span class="h-line"><span class="pname">「カワイイ ショウワ シェリー」</span>発売</span></h3>
+            <ul class="cal-meta">
+              <li><span>価格</span><b>24,800円</b></li>
+              <li><span>予約</span><b>受付中</b></li>
+              <li><span>終了条件</span><b>上限数に達し次第終了</b></li>
+              <li><span>最終確認</span><b>11月28日</b></li>
+            </ul>
+            <div class="cal-actions">
+              <a class="cal-link cal-link-live" href="https://shop.juniemoon.jp/en/blogs/ja/salesmethod-kss-ols" target="_blank" rel="noopener noreferrer">公式ページで購入・応募 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="cal-tile">
+            <div class="cal-tile-top">
+              <div class="cal-date"><div class="md">11/27</div><div class="dow">金曜日</div></div>
+              <span class="pill pill-done">発売済み</span>
+            </div>
+            <h3><span class="h-line"><span class="pname">「ドーリーデイズ ウィークエンド」</span></span><span class="h-line">再販分 発売</span></h3>
+            <ul class="cal-meta">
+              <li><span>価格</span><b>16,800円</b></li>
+              <li><span>種別</span><b>再販</b></li>
+              <li><span>最終確認</span><b>11月28日</b></li>
+            </ul>
+            <div class="cal-actions">
+              <a class="cal-link cal-link-open" href="https://shop.juniemoon.jp/en/blogs/english/20261110-doll" target="_blank" rel="noopener noreferrer">公式ページで見る <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="cal-tile">
+            <div class="cal-tile-top">
+              <div class="cal-date"><div class="md">記録</div><div class="dow">参考</div></div>
+              <span class="pill pill-past">終了・記録用</span>
+            </div>
+            <h3><span class="h-line"><span class="pname">カードキャプターさくら</span></span><span class="h-line">コラボモデル 抽選受付</span></h3>
+            <ul class="cal-meta">
+              <li><span>価格</span><b>33,500円</b></li>
+              <li><span>受付期間</span><b>約5日間</b></li>
+              <li><span>終了条件</span><b>日時指定</b></li>
+            </ul>
+            <div class="cal-actions">
+              <a class="cal-link cal-link-ended" href="https://shop.juniemoon.jp/en/pages/lottery-doll" target="_blank" rel="noopener noreferrer">受付終了（公式ページ） <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="cal-more">直近3件を表示しています</p>
+      </section>
+
+      </div><!-- /page-calendar -->
+
+      <!-- ===== Market records page ===== -->
+      <div class="page" id="page-market" data-page="market">
+        <div class="sub-header">
+          <div class="sub-header-top"><a class="back-link" href="#/">← トップへ戻る</a><span class="page-crumb">MARKET LOG</span></div>
+          <div class="sub-tile-head">
+            <span class="sub-tile-icon"><svg width="30" height="30" aria-hidden="true"><use href="#ic-chart"/></svg></span>
+            <div>
+              <h1 class="sub-tile-title">相場記録</h1>
+              <p class="sub-tile-en">MARKET LOG</p>
+              <p class="sub-tile-desc">売却実績をもとにした相場の記録です</p>
+            </div>
+          </div>
+          <nav class="sub-nav" aria-label="ページ移動">
+            <a class="sub-nav-tile" href="#/calendar"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-cal"/></svg></span>締切カレンダー</a>
+            <a class="sub-nav-tile is-active" href="#/market" aria-current="page"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-chart"/></svg></span>相場記録</a>
+            <a class="sub-nav-tile" href="#/guide"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-eye"/></svg></span>見分けガイド</a>
+          </nav>
+        </div>
+      <div class="market-band" style="margin-top:24px">
+        <section class="section" id="market">
+          <p class="section-lede">第1回の記録（2026年11月28日）から、売却が確認できた実績です。件数が少ないものは平均を出さず、実績そのままを載せています。</p>
+
+          <div class="market-grid">
+            <article class="market-card">
+              <h3><span class="pname">グウェンジェリカズミラクル</span></h3>
+              <div class="price-flow">
+                <span><span class="price-label">定価</span><span class="price-list">33,000円</span></span>
+                <span class="price-arrow">→</span>
+                <span><span class="price-label">売却実績</span><span class="price-sold">69,900円</span></span>
+              </div>
+              <span class="ratio">定価の約2.1倍</span>
+              <p class="market-meta">出典：メルカリ（売却確認済み）<br />実績1件のため参考値</p>
+              <div class="market-actions">
+                <a class="market-link" href="https://shop.juniemoon.jp/en/blogs/ja/20260728-doll2" target="_blank" rel="noopener noreferrer">公式ページで見る <span class="ext" aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="market-card">
+              <h3><span class="pname">ウナアンドドット</span></h3>
+              <div class="price-flow">
+                <span><span class="price-label">定価</span><span class="price-list">21,650円</span></span>
+                <span class="price-arrow">→</span>
+                <span><span class="price-label">売却実績</span><span class="price-sold">59,800円</span></span>
+              </div>
+              <span class="ratio">定価の約2.8倍</span>
+              <p class="market-meta">出典：ラクマ（売却確認済み・未開封）<br />実績1件のため参考値</p>
+              <div class="market-actions">
+                <a class="market-link" href="https://shop.juniemoon.jp/blogs/english/salesmethod-una-ols" target="_blank" rel="noopener noreferrer">公式ページで見る <span class="ext" aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="market-card">
+              <h3><span class="pname">桃色の姫</span></h3>
+              <div class="price-flow">
+                <span><span class="price-label">定価</span><span class="price-list">26,500円</span></span>
+                <span class="price-arrow">→</span>
+                <span><span class="price-label">売却実績</span><span class="price-sold">45,000〜85,000円</span></span>
+              </div>
+              <span class="ratio">実績2件</span>
+              <p class="market-meta">売却確認済みの実績2件<br />高額側の1件は特典付き</p>
+              <div class="market-actions">
+                <a class="market-link" href="https://shop.juniemoon.jp/blogs/ja/20250227-salesmethod-24momo-ols" target="_blank" rel="noopener noreferrer">公式ページで見る <span class="ext" aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+          <p class="market-note">記録は週1回更新。価格は確認日時点のもので、状態や付属品で変わります。</p>
+          <p style="text-align:center;margin:28px 0 0">
+            <a class="market-link" style="width:auto;padding:10px 28px" href="catalogue.html">カタログ（発売一覧）を見る</a>
+          </p>
+        </section>
+      </div>
+
+      </div><!-- /page-market -->
+
+      <!-- ===== Guide page ===== -->
+      <div class="page" id="page-guide" data-page="guide">
+        <div class="sub-header">
+          <div class="sub-header-top"><a class="back-link" href="#/">← トップへ戻る</a><span class="page-crumb">AUTHENTICITY</span></div>
+          <div class="sub-tile-head">
+            <span class="sub-tile-icon"><svg width="30" height="30" aria-hidden="true"><use href="#ic-eye"/></svg></span>
+            <div>
+              <h1 class="sub-tile-title">見分けガイド</h1>
+              <p class="sub-tile-en">AUTHENTICITY</p>
+              <p class="sub-tile-desc">本物と偽物を見分ける確認点のガイドです</p>
+            </div>
+          </div>
+          <nav class="sub-nav" aria-label="ページ移動">
+            <a class="sub-nav-tile" href="#/calendar"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-cal"/></svg></span>締切カレンダー</a>
+            <a class="sub-nav-tile" href="#/market"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-chart"/></svg></span>相場記録</a>
+            <a class="sub-nav-tile is-active" href="#/guide" aria-current="page"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-eye"/></svg></span>見分けガイド</a>
+          </nav>
+        </div>
+      <!-- ===== Guide body ===== -->
+      <section class="section" id="guide">
+        <nav class="guide-toc" aria-label="見分けガイドの目次">
+          <p class="guide-toc-label">目次<span class="en">CONTENTS</span></p>
+          <div class="guide-toc-grid">
+            <a class="toc-tile" href="#guide-ch-1" data-toc-target="guide-ch-1"><span class="pt-num" aria-hidden="true">I</span><span class="toc-title">年代・メーカー別の確認点</span></a>
+            <a class="toc-tile" href="#guide-ch-2" data-toc-target="guide-ch-2"><span class="pt-num" aria-hidden="true">II</span><span class="toc-title">目の仕組みとアイチップ</span></a>
+            <a class="toc-tile" href="#guide-ch-3" data-toc-target="guide-ch-3"><span class="pt-num" aria-hidden="true">III</span><span class="toc-title">ファクトリー／ICYなど非公式品の見分け方</span></a>
+            <a class="toc-tile" href="#guide-ch-4" data-toc-target="guide-ch-4"><span class="pt-num" aria-hidden="true">IV</span><span class="toc-title">箱と付属品</span></a>
+            <a class="toc-tile" href="#guide-ch-5" data-toc-target="guide-ch-5"><span class="pt-num" aria-hidden="true">V</span><span class="toc-title">写真では判別できないこと</span></a>
+            <a class="toc-tile" href="#guide-ch-6" data-toc-target="guide-ch-6"><span class="pt-num" aria-hidden="true">VI</span><span class="toc-title">よくある誤解</span></a>
+          </div>
+        </nav>
+        <p class="section-lede">本物かどうかは、ひとつの特徴では決まりません。名前のある公式リリースと照合し、複数の確認点を重ねて判断するのが基本です。このページでは、複数の独立したコレクター資料・公式発表で裏付けが取れた確認点だけを断定として書きます。出典が1つだけの情報や、出典によって見解が割れている点は、その旨を明記します。</p>
+
+        <div class="guide-evidence">
+          <h3>このガイドの書き方</h3>
+          <p>「裏付けあり」は、Blythopia、Planet Blythe、Toy Box Philosopher、Shannie Makes、Mooey &amp; May などの長期コレクター資料と、Junie Moon／CWC／グッドスマイルカンパニーの公式発表のうち、2つ以上で一致した内容です。単一出典のものは「単一出典」と表示し、断定には使いません。写真で確認できる点と、手に取らなければ分からない点を分けて書きます。</p>
+        </div>
+
+        <!-- I -->
+        <div class="guide-chapter" id="guide-ch-1">
+          <div class="guide-chapter-head"><span class="pt-num" aria-hidden="true">I</span><h2>年代・メーカー別の確認点</h2></div>
+          <p class="guide-chapter-lede">正規品は「ライセンスと、名前のあるリリース」で定義されます。まず、そのドールが実在する公式リリース名と一致するかを確認してください。</p>
+          <div class="diagram-row">
+            <figure class="diagram">
+              <p class="d-title">図解：頭部背面の刻印の位置（模式図）</p>
+              <svg viewBox="0 0 320 210" role="img" aria-label="頭の後ろと背中に刻印がある位置を示す模式図">
+                <ellipse cx="105" cy="78" rx="62" ry="66" fill="none" stroke="var(--violet)" stroke-width="2"/>
+                <path d="M43 78 C20 60 18 110 38 128 M167 78 C190 60 192 110 172 128" fill="none" stroke="var(--violet-pale)" stroke-width="2"/>
+                <rect x="62" y="52" width="86" height="46" rx="6" fill="rgba(184,147,74,0.12)" stroke="var(--gold)" stroke-width="1.6" stroke-dasharray="5 4"/>
+                <line x1="72" y1="66" x2="138" y2="66" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+                <line x1="72" y1="78" x2="126" y2="78" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+                <line x1="72" y1="90" x2="132" y2="90" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+                <text x="105" y="122" text-anchor="middle" font-size="11" fill="var(--ink-soft)">頭部背面</text>
+                <rect x="228" y="30" width="58" height="118" rx="24" fill="none" stroke="var(--violet)" stroke-width="2"/>
+                <rect x="238" y="58" width="38" height="40" rx="5" fill="rgba(184,147,74,0.12)" stroke="var(--gold)" stroke-width="1.6" stroke-dasharray="5 4"/>
+                <line x1="245" y1="70" x2="269" y2="70" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+                <line x1="245" y1="82" x2="263" y2="82" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+                <text x="257" y="166" text-anchor="middle" font-size="11" fill="var(--ink-soft)">ボディ背面</text>
+                <text x="160" y="198" text-anchor="middle" font-size="11" fill="var(--ink-soft)">破線の枠が刻印のおおよその位置</text>
+              </svg>
+              <figcaption>刻印は<b>頭部背面とボディ背面の両方</b>にあります。文言と年号はモールド年で変わるため、位置と「時代と合うか」を見ます。特定モデルの刻印文を模写した図ではありません。</figcaption>
+            </figure>
+            <figure class="diagram">
+              <p class="d-title">図解：ボディの関節の違い（模式図）</p>
+              <svg viewBox="0 0 320 210" role="img" aria-label="関節の少ない純正ボディと関節の多い非公式ボディのシルエット比較図">
+                <g stroke="var(--violet)" stroke-width="2" fill="none" stroke-linecap="round">
+                  <circle cx="90" cy="34" r="17"/>
+                  <path d="M90 51 V112 M90 62 L58 92 M90 62 L122 92 M90 112 L72 172 M90 112 L108 172"/>
+                </g>
+                <g fill="var(--surface)" stroke="var(--gold)" stroke-width="1.8">
+                  <circle cx="90" cy="62" r="4.5"/><circle cx="72" cy="140" r="4.5"/><circle cx="108" cy="140" r="4.5"/>
+                </g>
+                <text x="90" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">純正ストック</text>
+                <g stroke="var(--rose)" stroke-width="2" fill="none" stroke-linecap="round">
+                  <circle cx="230" cy="34" r="17"/>
+                  <path d="M230 51 V112 M230 62 L206 84 L196 108 M230 62 L254 84 L264 108 M230 112 L216 142 L212 172 M230 112 L244 142 L248 172"/>
+                </g>
+                <g fill="var(--surface)" stroke="var(--rose)" stroke-width="1.8">
+                  <circle cx="230" cy="62" r="4"/><circle cx="206" cy="84" r="4"/><circle cx="196" cy="108" r="4"/>
+                  <circle cx="254" cy="84" r="4"/><circle cx="264" cy="108" r="4"/>
+                  <circle cx="216" cy="142" r="4"/><circle cx="244" cy="142" r="4"/><circle cx="212" cy="170" r="4"/><circle cx="248" cy="170" r="4"/>
+                </g>
+                <path d="M282 96 l14 8 M296 96 l-14 8" stroke="var(--rose)" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="230" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">非公式の高可動ボディ</text>
+              </svg>
+              <figcaption>左：純正は腕が前後のみ、脚はクリック式。<b>丸印の少なさ</b>が見分けの目安です。右：非公式品は肘・手首・足首など関節が多く（実測18か所の例）、付け替え手が付くこともあります。体型そのものではなく<b>関節の構造</b>を示す模式図です。</figcaption>
+            </figure>
+          </div>
+          <div class="guide-grid">
+            <article class="fact-card">
+              <h3>ライセンスの系譜（ネオブライス）</h3>
+              <p class="genuine">ネオブライスは2001年6月にCWCのもとで初発売され、製造はタカラ（後のタカラトミー）が担当しました。CWCは一貫してクリエイティブ・ディレクター／プロデューサーです。公式リリース名が存在しないドールは、刻印が何であれ純正のネオブライスではありません。</p>
+              <p class="src">出典：<a href="https://blythopia.com/all-about-blythe/" target="_blank" rel="noopener noreferrer">Blythopia</a>／CWC公式告知</p>
+            </article>
+            <article class="fact-card">
+              <h3>2021年のメーカー交代</h3>
+              <p class="genuine">タカラトミーの製造は2021年7月まで。同年7月から製造と卸販売はグッドスマイルカンパニー（GSC）へ移りました。GSC／CWCの最初のドールは2022年最初のリリース「ソングオブロンドンメアリー」です。2022年以降の「新品のタカラ製」表記は誤りです。</p>
+              <p class="src">出典：<a href="https://www.blythedoll.com/en/news/20210406_infor/" target="_blank" rel="noopener noreferrer">blythedoll.com 公式告知</a>／<a href="https://www.dollyinsider.com/good-smile-company-and-blythe-doll-what/" target="_blank" rel="noopener noreferrer">Dolly Insider</a>／Blythopia</p>
+            </article>
+            <article class="fact-card">
+              <h3>GSC期の顔とボディ</h3>
+              <p class="genuine">GSC期の新しいフェイスタイプは「ラディエンスエボリューション」。ラディエンスリニューアルを基にした新モールドで、やや角張り、大人びた印象と公式に説明されています。一方、公式告知は「ドール自体に大きな変更はない。ボディは従来と同じモールド」と明記しています。新しい関節やサイズを本物の証拠として期待しないでください。</p>
+              <p class="src">出典：<a href="https://www.blythedoll.com/en/news/20211220_nbl_songoflondonmary/" target="_blank" rel="noopener noreferrer">blythedoll.com 公式</a>／Blythopia</p>
+            </article>
+            <article class="fact-card">
+              <h3>ケナー 1972年 — 刻印</h3>
+              <p class="genuine">全ビニール製、約11.5〜12インチ。頭部には「BLYTHE ™」「KENNER PRODUCTS」「Cincinnati, Ohio」、背中には「© 1972 GMFGI」「Patents Pending」「Made in Hong Kong」の刻印があります（GMFGI は General Mills Fun Group Inc.）。ただし刻印だけでなく、顔・ボディ・髪がケナー期の仕様と一致して初めて判断できます。</p>
+              <p class="src">出典：<a href="https://www.dollreference.com/kenner-dolls-usa/" target="_blank" rel="noopener noreferrer">Doll Reference</a>／<a href="https://www.thisisblythe.com/vintage-blythe-doll/" target="_blank" rel="noopener noreferrer">This Is Blythe</a></p>
+            </article>
+            <article class="fact-card">
+              <h3>アシュトン・ドレイク復刻は「偽物」ではない</h3>
+              <p class="genuine">ハズブロがライセンスを与えた正規の復刻です。2004〜2007年に米国で12体が販売されました（生産終了が2008年とする資料もあり、この点は資料により差があります）。表面はマットで、2005〜06年版は緑がかった肌色、2007年版は桃色寄りと報告されています。ケナー風でマット＋緑みがある場合は、偽物ではなくこの復刻の可能性があります。ただし「1972年ケナー」として売るのは誤りです。</p>
+              <p class="src">出典：<a href="https://www.diaryofadollhouse.com/ashton-drake-blythe-doll-replicas" target="_blank" rel="noopener noreferrer">Diary of a Dollhouse</a>／Alchetron（Wikipedia要約）</p>
+            </article>
+            <article class="fact-card">
+              <h3>フェイスモールドの順序</h3>
+              <p class="genuine">BL（2001〜02）→ EBL／エクセレント（2002〜04）→ SBL／スペリオール（2003〜08）→ RBL／ラディエンス（2006〜13）→ FBL／フェアレスト（2009〜16）→ RBL+（2013〜19）→ ラディエンスリニューアル（2017／2019〜21、タカラ最終期）→ ラディエンスエボリューション（2022〜現在、GSC）。出品のモールドが、そのリリース名・年次で成り立つかを確認します。なお現在の偽物は RBL 以降をコピーしたものと説明されており、RBL系の顔というだけでは何の証明にもなりません。モールドの写真判定は熟練者向けです。</p>
+              <p class="src">出典：<a href="https://blythopia.com/all-about-blythe/" target="_blank" rel="noopener noreferrer">Blythopia</a>／<a href="https://www.thisisblythe.com/blythe-doll-history-and-reincarnation-explained/" target="_blank" rel="noopener noreferrer">This Is Blythe</a>／ThisIsBlytheIsAScam</p>
+            </article>
+            <article class="fact-card">
+              <h3>純正ボディは「ほとんどポーズが取れない」</h3>
+              <p class="genuine">純正ネオの腕は前後に動くのみで、脚はクリック式に曲がります（クリック回数はボディの世代で異なると資料が食い違うため、回数を合否基準にしないでください）。例外は初期BL（2001〜02）のリカボディで、腕も脚も曲がります。対して典型的な偽物／DBSは Pure Neemo 風の高可動ボディで、Toy Box Philosopher の実測では関節18か所、付け替え手付きでした。肘・手首・足首の関節と付け替え手は写真で確認できます。</p>
+              <p class="src">出典：<a href="https://mooeyandmay.substack.com/p/real-blythe-fake-blythe-custom-blythe" target="_blank" rel="noopener noreferrer">Mooey &amp; May</a>／<a href="https://www.toyboxphilosopher.com/2022/05/patron-post-is-this-blythe.html?m=1" target="_blank" rel="noopener noreferrer">Toy Box Philosopher</a>／Planet Blythe／Blythopia</p>
+            </article>
+            <article class="fact-card">
+              <h3>背面の刻印 — 年号は「モールド年」</h3>
+              <p class="genuine">本物は頭部背面とボディ背面にメーカー表記の型押しがあり、両者が対応します。表記例（タカラ期）は頭部「Blythe TM, ©2006 Hasbro, Inc. ©CWC TOMY China」、ボディ「Blythe TM, ©2002 Hasbro, Inc. ©CWC TAKARA China」などですが、年号と会社名はモールド年で変わります。1つの文字列を暗記せず「時代と合うか」で見てください。年号は発売年ではなくモールド年です。ボディ背面に刻印が全くないのは強い警告です。ただし刻印の存在自体は証明になりません（第VI章）。</p>
+              <p class="src">出典：<a href="https://shanniemakes.com/blythe-real-or-fake/" target="_blank" rel="noopener noreferrer">Shannie Makes</a>／Toy Box Philosopher／<a href="https://www.dollyinsider.com/middie-blythe/" target="_blank" rel="noopener noreferrer">Dolly Insider（ミディの刻印解説）</a></p>
+            </article>
+            <article class="fact-card">
+              <h3>スカルプの合いと色の一致</h3>
+              <p class="genuine">本物（Shannie のタカラ製実例）はスカルプが頭にぴたりと合い隙間がなく、素材が違っても肌・スカルプ・顔・ボディの色が頭からつま先まで近接しています。彼女の偽物はスカルプに隙間があり、スカルプ色≠顔色≠胴体≠手足でした。公式リリースに存在しない髪色も警告材料です。隙間と色の不一致は、明るい写真なら確認できます。</p>
+              <p class="src">出典：<a href="https://shanniemakes.com/blythe-real-or-fake/" target="_blank" rel="noopener noreferrer">Shannie Makes</a>／<a href="https://blythopia.com/2015/06/14/avoiding-factory-and-fake-blythe-dolls-on-ebay/" target="_blank" rel="noopener noreferrer">Blythopia</a>／<a href="https://planetblythe.neocities.org/newcomers/newbieHome" target="_blank" rel="noopener noreferrer">Planet Blythe</a></p>
+            </article>
+            <article class="fact-card">
+              <h3>プルストリングは純正では1本</h3>
+              <p class="genuine">純正は、背面板中央の金属縁の穴から出るプルストリング1本＋リング1つで、引くたびに目の4ポジションが順に切り替わります。2本目は純正仕様ではありません。ただし2本目は「スリープアイ」のカスタム追加でもあるため、2本＝偽物ではなく「改造されている」証拠です（第VI章）。紐が穴から出ていない点も、実例で偽物側の特徴として報告されています。出品写真で本数を数えてください。</p>
+              <p class="src">出典：Shannie Makes／Mooey &amp; May</p>
+            </article>
+            <article class="fact-card">
+              <h3>サイズ</h3>
+              <p class="genuine">ネオ／ケナーのフルサイズは約28〜28.5cm（11〜11.5インチ）、頭の大きな約1/6スケールです。ミディ（約20cm）とプチ（約11cm）は別ラインで目の仕組みも違うため、ネオの確認点をそのまま当てはめないでください。「ネオ」と称してサイズが大きく異なるものは表記誤りです。</p>
+              <p class="src">出典：Blythopia／<a href="https://www.thisisblythe.com/what-is-a-neo-blythe/" target="_blank" rel="noopener noreferrer">This Is Blythe</a></p>
+            </article>
+            <article class="fact-card">
+              <h3>顔の仕上げはモールドで異なる <span class="tag-note">単独では使えない</span></h3>
+              <p>BLにはマットなものが複数あり、EBLは光沢寄り、FBLはセミマットで頬がふっくら・瞳が大きめ、後期の純正ネオの多くは光沢あり、と資料は一様ではありません。偽物もマットと光沢の両方で売られています。仕上げは補助情報に留めてください（第VI章の誤解1）。</p>
+              <p class="src">出典：Blythopia／Mooey &amp; May／Planet Blythe</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- II -->
+        <div class="guide-chapter" id="guide-ch-2">
+          <div class="guide-chapter-head"><span class="pt-num" aria-hidden="true">II</span><h2>目の仕組みとアイチップ</h2></div>
+          <p class="guide-chapter-lede">「目が変わる」こと自体は偽物も再現しています。効くのは、そのリリース固有の仕様と4ポジションすべてが一致するかどうかです。</p>
+          <div class="diagram-row">
+            <figure class="diagram">
+              <p class="d-title">図解：アイチェンジの仕組みと4色の配置（模式図）</p>
+              <svg viewBox="0 0 320 220" role="img" aria-label="プルストリングで回転する円盤にアイチップ4色が並ぶ仕組みの模式図">
+                <ellipse cx="92" cy="66" rx="46" ry="50" fill="none" stroke="var(--violet)" stroke-width="2"/>
+                <circle cx="92" cy="66" r="5" fill="none" stroke="var(--gold)" stroke-width="1.8"/>
+                <path d="M92 71 V128" stroke="var(--gold)" stroke-width="2"/>
+                <circle cx="92" cy="140" r="7" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                <text x="92" y="136" text-anchor="middle" font-size="10.5" fill="var(--ink-soft)">後ろの紐を引く</text>
+                <path d="M140 92 C168 108 186 96 204 78" fill="none" stroke="var(--violet-pale)" stroke-width="2" stroke-dasharray="4 4"/>
+                <path d="M204 78 l-10 1 M204 78 l-3 9" stroke="var(--violet-pale)" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="238" cy="86" r="52" fill="none" stroke="var(--violet)" stroke-width="2"/>
+                <path d="M238 34 V138 M186 86 H290" stroke="var(--line)" stroke-width="1.4"/>
+                <path d="M252 46 A44 44 0 0 1 272 66" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                <path d="M272 66 l-9 -1 M272 66 l-2 -9" stroke="var(--gold)" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="238" cy="58" r="13" fill="#e8873a"/>
+                <circle cx="266" cy="86" r="13" fill="#3f7fd1"/>
+                <circle cx="238" cy="114" r="13" fill="#e77ba4"/>
+                <circle cx="210" cy="86" r="13" fill="#4da65e"/>
+                <text x="238" y="22" text-anchor="middle" font-size="10.5" fill="var(--ink-soft)">回転する目の円盤（頭の中）</text>
+                <text x="160" y="176" text-anchor="middle" font-size="11" fill="var(--ink)">デフォルト色の例（Junie Moon 仕様）</text>
+                <g font-size="10.5" fill="var(--ink-soft)">
+                  <circle cx="52" cy="194" r="6" fill="#3f7fd1"/><text x="62" y="198">ブルー（右）</text>
+                  <circle cx="132" cy="194" r="6" fill="#e8873a"/><text x="142" y="198">オレンジ（正面）</text>
+                  <circle cx="238" cy="194" r="6" fill="#4da65e"/><text x="248" y="198">グリーン（左）</text>
+                </g>
+                <g font-size="10.5" fill="var(--ink-soft)">
+                  <circle cx="52" cy="212" r="6" fill="#e77ba4"/><text x="62" y="216">ピンク（正面）</text>
+                  <text x="142" y="216">※ 左右表記は本文の注意を参照</text>
+                </g>
+              </svg>
+              <figcaption>紐を1回引くたびに円盤が回り、<b>色と視線が同時に</b>切り替わります。色名と向きはデフォルト色リリースの Junie Moon 仕様の例で、限定版ではスペシャルカラーになります。顔立ちを描いた図ではなく、<b>機構の模式図</b>です。</figcaption>
+            </figure>
+            <figure class="diagram">
+              <p class="d-title">図解：斜めから見た目の収まり（模式図）</p>
+              <svg viewBox="0 0 320 220" role="img" aria-label="斜めから見たとき目が顔に近く収まる正規品と、目が奥に沈む偽物の比較模式図">
+                <path d="M28 44 C28 20 66 12 92 26 C118 40 122 84 104 118 C92 140 60 148 42 130 C24 112 28 76 28 44Z" fill="none" stroke="var(--violet)" stroke-width="2"/>
+                <ellipse cx="76" cy="70" rx="24" ry="17" fill="none" stroke="var(--gold)" stroke-width="1.6"/>
+                <circle cx="80" cy="70" r="9" fill="var(--violet)"/>
+                <circle cx="83" cy="67" r="3" fill="#fff"/>
+                <path d="M52 56 C64 48 90 48 100 57" fill="none" stroke="var(--ink-soft)" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="72" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">正規品</text>
+                <text x="72" y="186" text-anchor="middle" font-size="10.5" fill="var(--ink-soft)">目が顔に近く、隙間が小さい</text>
+                <text x="72" y="202" text-anchor="middle" font-size="10.5" fill="var(--ink-soft)">他のチップは見えない</text>
+                <path d="M196 44 C196 20 234 12 260 26 C286 40 290 84 272 118 C260 140 228 148 210 130 C192 112 196 76 196 44Z" fill="none" stroke="var(--rose)" stroke-width="2"/>
+                <ellipse cx="244" cy="70" rx="24" ry="17" fill="rgba(156,61,99,0.10)" stroke="var(--rose)" stroke-width="1.6"/>
+                <circle cx="252" cy="72" r="7" fill="var(--rose)"/>
+                <circle cx="232" cy="64" r="4.5" fill="none" stroke="var(--rose)" stroke-width="1.4" stroke-dasharray="3 3"/>
+                <circle cx="236" cy="82" r="4.5" fill="none" stroke="var(--rose)" stroke-width="1.4" stroke-dasharray="3 3"/>
+                <path d="M220 52 C234 42 262 44 270 56" fill="none" stroke="var(--ink-soft)" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="240" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">偽物に多い例</text>
+                <text x="240" y="186" text-anchor="middle" font-size="10.5" fill="var(--ink-soft)">目が奥に沈み、隙間が大きい</text>
+                <text x="240" y="202" text-anchor="middle" font-size="10.5" fill="var(--ink-soft)">破線＝ソケット内の他の瞳が見える</text>
+              </svg>
+              <figcaption>出品写真では<b>3/4の角度と上向き</b>のカットを求めてください。輪郭は特定モデルの顔ではなく、<b>目の奥行きの差</b>だけを示す模式図です。</figcaption>
+            </figure>
+          </div>
+          <div class="guide-grid">
+            <article class="fact-card">
+              <h3>仕組み：色と視線が一緒に変わる</h3>
+              <p class="genuine">頭の後ろの紐を1回引くと目の機構が回転し、色と視線の向きが同時に変わり、切り替えの瞬間にまぶたが一瞬閉じます。アイチップは合計4組です。仕組み自体はDBS／TBLもコピーしているため、「目が変わる」だけでは本物の証拠になりません。4色すべてを写した写真がある場合に限り、写真判定が可能です。</p>
+              <p class="src">出典：Blythopia／Toy Box Philosopher／World Collectors Net</p>
+            </article>
+            <article class="fact-card">
+              <h3>デフォルト色は「そのリリースの公式仕様」で照合する</h3>
+              <p class="genuine">デフォルト色のリリースについて、Junie Moon の最終仕様は一貫して「ブルー（右向き）、オレンジ（正面）、グリーン（左向き）、ピンク（正面）」と記載しています（例：アーバンフェアリーエリーほか2023〜26年の複数リリース）。</p>
+              <p><span class="tag-warn">左右表記は出典で割れています</span> Blythopia は「ブルー（左向き）…グリーン（右向き）」と逆の左右で記し、Mooey &amp; May は Junie Moon と同じ左右です。人形側か見る側か、基準の違いと考えられます。そのため左右だけで不合格にせず、必ずモデルごとの Junie Moon 公式仕様の原文と照合してください。</p>
+              <p class="src">出典：<a href="https://shop.juniemoon.jp/en/blogs/english/20230428-urbanfairyellie" target="_blank" rel="noopener noreferrer">Junie Moon 公式（アーバンフェアリーエリー最終仕様）</a>／<a href="https://www.goodsmile.com/en/product/11998/Blythe+Urban+Fairy+Ellie" target="_blank" rel="noopener noreferrer">グッドスマイルカンパニー</a>／Blythopia／Mooey &amp; May</p>
+            </article>
+            <article class="fact-card">
+              <h3>ケナーの目の並び</h3>
+              <p class="genuine">ケナーの順序はグリーン→ピンク→アンバー→ブルーと報告され、ブルーとグリーンは横目、アンバーとピンクは正面です。4色すべて正面のみ、あるいは全く違う色のケナー風ドールは、純正ケナーの機構ではありません（カスタムの可能性は残ります）。</p>
+              <p class="src">出典：<a href="https://www.worldcollectorsnet.com/articles/eyes-blythe-friends/" target="_blank" rel="noopener noreferrer">World Collectors Net</a>／Mego Museum フォーラムの復刻説明</p>
+            </article>
+            <article class="fact-card">
+              <h3>「スペシャルカラー」は正常です</h3>
+              <p class="genuine">限定／CWC限定リリースでは、1色・複数色・4色すべてがスペシャルカラー（プリントやホログラムを含む）になることがあり、Junie Moon の仕様にリリースごとに明記されます。デフォルトと違う＝偽物ではありません。逆に偽物／DBSの標準セットもデフォルト色ではないため、色の違い自体はどちらとも決め手にならず、「名前のあるリリースと正確に一致するか」だけが意味を持ちます。</p>
+              <p class="src">出典：Junie Moon 公式仕様／Toy Box Philosopher</p>
+            </article>
+            <article class="fact-card">
+              <h3>目の収まりと隙間</h3>
+              <p class="genuine">本物の目はフェイスプレートに近く収まり、斜め（3/4）から見た隙間が小さく、ソケット内に他のアイチップは見えません。偽物は機構が頭の奥に収まり、3/4視点で隙間が大きく、上を向いたときにソケット内にはっきり他の瞳が見え、目の下・周囲に余分な空間があると報告されています。3/4と上向きの写真を求めてください。</p>
+              <p class="src">出典：<a href="https://planetblythe.neocities.org/newcomers/newbieHome" target="_blank" rel="noopener noreferrer">Planet Blythe</a>／Shannie Makes</p>
+            </article>
+            <article class="fact-card">
+              <h3>まつ毛と「眉・歯」の有無</h3>
+              <p class="genuine">純正のまつ毛はデフォルト／黒（または仕様記載のスペシャル）です。偽物のまつ毛は質が低く上向きに広がりがちで、DBS実例では本物よりずっと長く細かったと報告されています。また純正ストックには眉が一切なく、見える歯もありません。DBS「Fiona」にはステンシルの眉と、描かれた歯と舌のある開いた口がありました。「未カスタムの純正」として売られているドールに眉・歯があれば純正ストックではありません。カスタム品では眉・歯はカスタムの証拠にすぎません。</p>
+              <p class="src">出典：Planet Blythe／Toy Box Philosopher／NamuWiki／Tamamoa（Tufts）</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- III -->
+        <div class="guide-chapter" id="guide-ch-3">
+          <div class="guide-chapter-head"><span class="pt-num" aria-hidden="true">III</span><h2>ファクトリー／ICYなど非公式品の見分け方</h2></div>
+          <p class="guide-chapter-lede">「ファクトリー」は本物の等級ではありません。現代の出品でこの言葉が出たら、非公式品として扱うのが資料の一致した見解です。</p>
+          <div class="guide-grid">
+            <article class="fact-card">
+              <h3>用語の定義</h3>
+              <ul>
+                <li><b>フェイク（偽物）</b>：非公式パーツのみで作られた、コピー型のドール全体。</li>
+                <li><b>ファクトリー（本来の意味）</b>：公式パーツ（多くは工場から持ち出されたもの）で組まれたもの。別リリース同士の寄せ集めが多く、品質検査落ちのパーツも混じります。Blythopia はこの流出パーツ由来を2008年頃までとしています。</li>
+                <li><b>TBL</b>：「Taobao Blythe」の略で、コレクター側の通称です。会社名でもモールド名でもありません。実体はDBS製の模倣品です。</li>
+                <li><b>DBS</b>：Zhongshan Debisheng Toys。よく出回る高品質模倣品のメーカーで、純正リリースに存在しない「開いた口・歯が見える」フェイスモールド3種を含みます。</li>
+                <li><b>ICY</b>：当初は頬がふっくらし目元がアーモンド型の独自フェイスプレートを持ち、箱と服付きで売られていました。現在は出品文で TBL／DBS を指して緩く使われることが多く、「ICY」の一語では当初の ICY 製品かどうか判別できません。</li>
+                <li><b>その他の名前</b>：Blyth、Yummon、Basaak、Blyss、Jecci 5、Blybe、「Taobao Blythe／Tao Girl」なども模倣品の販売名として報告されています。いずれもライセンスのあるブライスのラインではありません。</li>
+              </ul>
+              <p class="src">出典：<a href="https://blythopia.com/2015/06/14/avoiding-factory-and-fake-blythe-dolls-on-ebay/" target="_blank" rel="noopener noreferrer">Blythopia</a>／Planet Blythe／Toy Box Philosopher／ThisIsBlytheIsAScam／NamuWiki</p>
+            </article>
+            <article class="fact-card">
+              <h3>「今日のファクトリー」は本物ではない</h3>
+              <p class="genuine">Planet Blythe は「ベテランコレクターの多くは、本当のファクトリードールはもう存在しないという見解で一致している」とし、可動ボディの偽物は同じ工場製ではなく素材も型も異なると述べます。Mooey &amp; May と NamuWiki も同旨です。「ファクトリー品＝本物だが安い」という売り文句を、本物の等級として受け取らないでください。</p>
+              <p class="src">出典：Planet Blythe／Mooey &amp; May／NamuWiki</p>
+            </article>
+            <article class="fact-card">
+              <h3>出品文の危険信号</h3>
+              <p class="genuine">リリース名がなく「factory」「TBL」「nude Blythe（裸のブライス）」とだけ書かれた出品。Blythopia が挙げる実例は「Takara 12″ Neo Blythe Doll Long Hair Perfect Nude Doll From Factory」「Nude Factory Blythe doll – Magenta hair」「12 inch nude Takara Blythe rare real 1pc」などです。出品者の他の商品も確認してください。公式リリース数点に多数のファクトリー品を混ぜて売る出品者は、Blythopia が警告しています。未改造のTBLを「カスタム」「Takara」と偽る手口も報告されています。</p>
+              <p class="src">出典：Blythopia／Planet Blythe</p>
+            </article>
+            <article class="fact-card">
+              <h3>売られ方と価格の目安 <span class="tag-note">価格は単独では証拠にならない</span></h3>
+              <p class="genuine">典型は、裸・純正衣装なし・公式箱なしで、偽 Pure Neemo 風ボディ、付け替え手や追加フェイスプレート付きで売られる形です。価格帯は偽物／DBSが US$20〜50、本物のネオ新品が US$100〜400（リリースと希少性による）、調査時に確認した Junie Moon の定価は ¥20,350〜¥33,500 でした。US$20〜50の「裸のネオ」は組み合わせとしての警告です。ただし本物の裸の中古が US$60〜80 で正当に売れることもあるため、価格だけで断定しないでください。</p>
+              <p class="src">出典：Planet Blythe／ThisIsBlytheIsAScam／Toy Box Philosopher／Mooey &amp; May／Junie Moon 公式仕様</p>
+            </article>
+            <article class="fact-card">
+              <h3>カスタム品を買うとき</h3>
+              <p class="genuine">正規のカスタマーは、土台が公式か偽物かを明示します。手頃さのために偽物の土台を使うカスタマーもいれば、公式のみを使う人もいます。購入前に直接確認してください。未改造のTBLを「カスタム」や「Takara」として転売するのは、報告されている詐欺パターンです。</p>
+              <p class="src">出典：Mooey &amp; May／Planet Blythe</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- IV -->
+        <div class="guide-chapter" id="guide-ch-4">
+          <div class="guide-chapter-head"><span class="pt-num" aria-hidden="true">IV</span><h2>箱と付属品</h2></div>
+          <p class="guide-chapter-lede">箱は「そのリリースのセット内容と1点ずつ一致するか」を見る道具です。箱があること自体は本物の証明にはなりません。</p>
+          <div class="guide-grid">
+            <article class="fact-card">
+              <h3>公式仕様との一点照合が最有力の写真チェック</h3>
+              <p class="genuine">本物は、その名前のリリース専用の公式箱で届きます。各リリースは公式イラストと、フェイスタイプ・フェイスカラー・メイク・目の色・髪・正確なセット内容を記した Junie Moon／CWC の最終仕様告知が先行します。出品写真の箱・衣装・付属品が、その仕様のセットリストと1点ずつ一致するかを確認してください。模倣ブランドも似たデザイン言語のカラフルな箱を使い、特定リリース狙いの偽物はコピー箱で届きます。</p>
+              <p class="src">出典：Mooey &amp; May／Planet Blythe／Blythopia</p>
+            </article>
+            <article class="fact-card">
+              <h3>セット内容とスタンド</h3>
+              <p class="genuine">Junie Moon の最終仕様はリリースごとに、例として「ドール、ドレス、ペチコート／ショーツ、ソックス、シューズ、帽子・アクセサリー、スタンド」のように内訳を列記し、スタンドの形式（ウエストホルダー、脚・足サポート、ショートスタンド）や、限定版では装飾付きのアイチェンジ用プルチャーム／リングまで指定します。現在のスタンドはクローバー型（ウエスト型と、ガウン用の脚を抱える型）と複数の資料が述べます。「完品」と称しながらスタンドと記載の衣装一式を欠くものは純正の完品ではありません。ただし中古の本物は裸・不完品で売られるのが普通なので、不完品＝偽物ではありません。</p>
+              <p class="src">出典：<a href="https://shop.juniemoon.jp/en/blogs/english/20230428-urbanfairyellie" target="_blank" rel="noopener noreferrer">Junie Moon 公式仕様</a>／Mooey &amp; May／Planet Blythe</p>
+            </article>
+            <article class="fact-card">
+              <h3>証明書・ブックレットは確認点にしない <span class="tag-warn">裏付けなし</span></h3>
+              <p class="genuine">標準的なネオブライスに証明書が付属するという裏付けは、今回の調査では得られませんでした。2023〜26年の複数リリースについて Junie Moon／グッドスマイルの最終仕様「セット内容」を確認しても、証明書もブックレットも記載がありません。「証明書がある／ない」で真贋を判断しないでください。証明書の付属を本物の条件のように書く商業ブログは、Blythopia、Planet Blythe、Toy Box Philosopher、Junie Moon、グッドスマイルのいずれでも裏付けられていません。</p>
+              <p class="src">出典：Junie Moon 公式「セット内容」（複数リリース）／Blythopia・Planet Blythe に記載なし</p>
+            </article>
+            <article class="fact-card">
+              <h3>偽物が多いと名指しされたモデル（2015年リスト）</h3>
+              <p class="genuine"><span class="tag-note">2015年時点のリスト。現在の全量ではありません</span></p>
+              <p>Blythopia の「偽物が確認されたドール一覧」（2015年6月）で、偽物の箱入りで出回ったもの：Simply Mango、Simply Guava、Urban Cowgirl、Last Kiss。このうち Simply Mango／Simply Guava／Urban Cowgirl は Planet Blythe も独立に名指ししており、裏付けありです。</p>
+              <p><span class="tag-note">単一出典（Blythopiaのみ）</span> Ten Happy Memories、Margo Unique Girl、Miss Sally Rice、Ultimate Tour、Penny Precious、Monique Magnifique、Ahcahcum Zukin、Alexis Emerald、Curly Blue Babe、Marrakech Melange、Gentle River。Kiss Me True は Planet Blythe のみの単一出典です。Blythopia は当時、偽造側が人気の高い半透明（トランスルーセント）ドールへ移行しつつあるとも記しています。</p>
+              <p>モデル固有の物理的な判別点（「このモデルの偽物は常にここが違う」）は、複数出典で裏付けられたものが見つかりませんでした。これらの名前については、箱の写真だけで買わず、頭部・ボディ背面の写真、4ポジションすべての目の写真、出所の説明を求めてください。</p>
+              <p class="src">出典：<a href="https://blythopia.com/2015/06/14/list-of-known-faked-blythe-dolls/" target="_blank" rel="noopener noreferrer">Blythopia「List of known faked Blythe dolls」</a>／Planet Blythe／Toy Box Philosopher</p>
+            </article>
+            <article class="fact-card">
+              <h3>正規の購入先</h3>
+              <p class="genuine">Junie Moon は CWC の小売部門／公式ショップで、GSC期のリリースはグッドスマイル米国法人でも扱います。公式ショップでの購入は本物が保証されます。中古は eBay、メルカリ、まんだらけが通常のコレクター経路ですが、写真チェックが前提です。AliExpress／Taobao の偽物価格帯の「ブライス」が模倣品の主経路だと複数資料が指摘しています。</p>
+              <p class="src">出典：Mooey &amp; May／Shannie Makes</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- V -->
+        <div class="guide-chapter" id="guide-ch-5">
+          <div class="guide-chapter-head"><span class="pt-num" aria-hidden="true">V</span><h2>写真では判別できないこと</h2></div>
+          <p class="guide-chapter-lede">以下は静止画では決着しません。遠隔で買う場合は、編集なしのプルストリング動画を求めるのが資料の勧める方法です。</p>
+          <div class="myth-list">
+            <article class="myth-card">
+              <h3>目の機構が正常に動くか</h3>
+              <p>引き心地の強さと重いクリック感、色が変わって「そのまま止まるか」、まぶたが半開きで引っかからないかは、手に取るか動画でしか分かりません。実例では、本物（10年物）は強い手応えとクリックで色が保持された一方、偽物は色が変わっても保持されませんでした。DBS実例では目が半開きで止まり、指で動かす必要がありました。</p>
+              <p class="src">出典：<a href="https://shanniemakes.com/blythe-real-or-fake/" target="_blank" rel="noopener noreferrer">Shannie Makes</a>／<a href="https://www.toyboxphilosopher.com/2022/05/patron-post-is-this-blythe.html?m=1" target="_blank" rel="noopener noreferrer">Toy Box Philosopher</a></p>
+            </article>
+            <article class="myth-card">
+              <h3>箱入りの「特定リリース狙い」偽物</h3>
+              <p>Blythopia は、一部は「出品写真からは見分けがつかず、純正の箱と衣装付きで届いた」と記します。Toy Box Philosopher も、正規らしく見える刻印を持つ偽物があり「手に取るまで判別が難しい」と述べます。第IV章のモデル名に該当する場合は特に、写真だけで結論を出さないでください。</p>
+              <p class="src">出典：Blythopia／Toy Box Philosopher</p>
+            </article>
+            <article class="myth-card">
+              <h3>素材の質感・重さ・プラスチックの厚み</h3>
+              <p>偽物のプラスチックが薄く扱いにくいこと、DBSボディの重さ・密度の感触の違い、頭とボディの色の差は、いずれも手に取った観察として報告されたもので、静止画のテストにはなりません。</p>
+              <p class="src">出典：Planet Blythe／Toy Box Philosopher</p>
+            </article>
+            <article class="myth-card">
+              <h3>カスタム品の「土台」が本物かどうか</h3>
+              <p>彫刻、サンディングによるマット化、アイチップ交換、植毛、ボディ交換、スリープアイの紐追加といったカスタムは、純正の判別点の多くを消すか置き換えます。資料が一致して勧める唯一の確実な方法は、出品者／カスタマーへの確認と出所の説明であり、写真の鑑定ではありません。</p>
+              <p class="src">出典：Mooey &amp; May／Planet Blythe</p>
+            </article>
+            <article class="myth-card">
+              <h3>ケナーの状態（機構の詰まり・紐の劣化・黄変・髪の状態）</h3>
+              <p>これらは手元での状態確認事項としてコレクター資料に記されます。動くプルストリングは「購入前に優しく確認する」もの、つまり対面か動画での確認が前提です。</p>
+              <p class="src">出典：<a href="https://www.thisisblythe.com/vintage-blythe-doll/" target="_blank" rel="noopener noreferrer">This Is Blythe</a>／World Collectors Net</p>
+            </article>
+            <article class="myth-card">
+              <h3><span class="tag-warn">未検証</span> GSC期（2022年〜）の刻印の正確な文字列</h3>
+              <p>カスタム品の背面板に「Blythe ©2022 Hasbro ©CWC ©CSC CHINA」と読める写真がSNSで1件索引されましたが、2つ目の信頼できる出典で裏付けが取れていません。そのため、このガイドではGSC期の刻印の正確な文字列を掲載しません。GSC／Junie Moon の公式資料か、2つ目のコレクター資料で確認できるまで未検証として扱います。</p>
+              <p class="src">出典：単一のSNS写真のみ（裏付けなし）</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- VI -->
+        <div class="guide-chapter" id="guide-ch-6">
+          <div class="guide-chapter-head"><span class="pt-num" aria-hidden="true">VI</span><h2>よくある誤解</h2></div>
+          <p class="guide-chapter-lede">広く繰り返されている「判別法」のうち、資料が誤り・過大・根拠なしとするものです。これら単独で判断しないでください。</p>
+          <div class="myth-list">
+            <article class="myth-card">
+              <h3>誤解1「マットな顔＝偽物／光沢＝本物」— 誤り</h3>
+              <p>本物のマット／セミマットには、BLの一部、FBLのセミマット、アシュトン・ドレイク復刻の全数、少数の限定版があります。偽物はマットと光沢の両方で売られています。マットは複数の兆候の1つにすぎず、単独では決め手になりません。</p>
+              <p class="src">出典：Blythopia／Mooey &amp; May／Planet Blythe／Tamamoa</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解2「刻印があるから本物」— 誤り</h3>
+              <p>Shannie の偽物は、頭部背面の文言を一字一句コピーしていました（書体がわずかに広いのみ）。Toy Box Philosopher も「正規らしく見える工場刻印を持つ偽物がある」と述べます。ファクトリー品は定義上、本物のパーツ由来の刻印を持ちます。刻印は「時代と合うか」の確認であって証明ではありません。逆に、純正と称するドールでボディ刻印の欠落は強い警告です。</p>
+              <p class="src">出典：Shannie Makes／Toy Box Philosopher／Blythopia</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解3「ブライスの箱に入っているから本物」— 誤り</h3>
+              <p>Simply Mango／Guava、Urban Cowgirl、Last Kiss にはコピー箱があり、出品写真では見分けがつかない箱入り偽物が存在します（第IV章）。</p>
+              <p class="src">出典：Blythopia／Toy Box Philosopher</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解4「可動ボディ＝偽物のドール」— 過大です</h3>
+              <p>可動ボディは「そのボディが純正ではない」強い証拠ですが、所有者が本物の頭を正規の Azone Pure Neemo／Obitsu 22 ボディに載せるのは一般的だと Planet Blythe は述べます。偽物がタカラ風ボディで売られることもあります。頭とボディは分けて判断し、純正風ボディが頭を本物にすることもありません。</p>
+              <p class="src">出典：Planet Blythe／Mooey &amp; May</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解5「プルストリング2本＝偽物」— 過大です</h3>
+              <p>純正は1本でスリープアイはありません。2本目はカスタム追加（スリープアイ）で、カスタムされた本物にも偽物にも見られます（Shannie の偽物にもありました）。証明するのは「改造されている」ことであって、土台が偽物であることではありません。</p>
+              <p class="src">出典：Mooey &amp; May／Shannie Makes</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解6「眉・歯がある＝偽物」— 純正ストックに限れば正しい</h3>
+              <p>純正ストックには眉も見える歯もありません。ただしカスタムされた本物には、アーティストが描いた眉や彫った唇・歯がある場合があります。「未カスタムの純正」として売られている場合にだけ当てはめてください。</p>
+              <p class="src">出典：Toy Box Philosopher／Planet Blythe</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解7「ネジ穴はスカルプの継ぎ目から正確に1mm」— 根拠なし <span class="tag-warn">否定された説</span></h3>
+              <p>流通しているこの数値ルールを、Shannie が自分の本物・偽物ペアで検証したところ「両方とも同じ距離に見えた」とし、支持していません。ミリ単位のルールとして使わないでください。</p>
+              <p class="src">出典：Shannie Makes（詳細な実測を行った唯一の検証）</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解8「プルリング／アイレットの金属色で分かる」— 当てになりません <span class="tag-warn">見解が割れています</span></h3>
+              <p>「本物のリングは肌色に合う」という説は伝聞として報告される一方、Shannie の偽物のリングには名前チャームが付いており、アイレットの金属色は並べて比べなければ判別できませんでした。限定／GSC期のリリースには公式仕様として装飾モチーフのプルチャームがあるため、チャーム自体も偽物の証拠にはなりません。</p>
+              <p class="src">出典：Shannie Makes／Junie Moon 公式仕様</p>
+            </article>
+            <article class="myth-card">
+              <h3>誤解9「安い＝偽物／高い＝本物」— 単独では当てになりません</h3>
+              <p>本物の裸の中古が US$60〜80 で売れることと、AliExpress の偽物が純正価格以上で転売されることの両方が記録されています。価格は「確認を始める合図」であって、結論ではありません。</p>
+              <p class="src">出典：Planet Blythe／Mooey &amp; May</p>
+            </article>
+            <article class="myth-card">
+              <h3>注意「公表されたアイチップ色名が真贋を決める」— 色名は誤ることがあります <span class="tag-note">単一出典の体験談</span></h3>
+              <p>Shannie の Hello Harvest では、公表された色名と順序が、彼女のドールとも他の所有者の動画とも一致しませんでした。二次出品の色名は誤ることがあります。同じリリースの、確認済みの所有者の写真を複数比べてください。これは体験談に基づく注意であり、ルールとしては扱いません。</p>
+              <p class="src">出典：Shannie Makes（所有者による詳細比較、単一出典）</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="guide-banner">
+          <svg class="rose-big" width="44" height="44" aria-hidden="true"><use href="#ic-rose"/></svg>
+          <p class="catch">買う前に、まず確認。</p>
+          <p>最有力の組み合わせは「名前のある公式リリースと仕様が一致すること」「プルストリング1本」「関節の少ない純正ボディ」「純正ストックなら眉・歯がないこと」「背面写真があれば時代と合う刻印」です。どれか1つではなく、重ねて見てください。</p>
+          <a class="btn btn-ghost" href="#/" style="border-color:var(--violet);color:var(--violet)">トップへ戻る →</a>
+        </div>
+
+        <div class="guide-sources">
+          <h2>出典一覧（2026年11月28日確認）</h2>
+          <ul>
+            <li>Blythopia — <a href="https://blythopia.com/all-about-blythe/" target="_blank" rel="noopener noreferrer">All About Blythe（歴史・モールド）</a>／<a href="https://blythopia.com/2015/06/14/list-of-known-faked-blythe-dolls/" target="_blank" rel="noopener noreferrer">偽物が確認されたドール一覧（2015年6月）</a>／<a href="https://blythopia.com/2015/06/14/avoiding-factory-and-fake-blythe-dolls-on-ebay/" target="_blank" rel="noopener noreferrer">ファクトリー・偽物の回避</a></li>
+            <li>CWC／ブライス公式 — <a href="https://www.blythedoll.com/en/news/20210406_infor/" target="_blank" rel="noopener noreferrer">販売元変更の告知（2021年7月からGSC）</a>／<a href="https://www.blythedoll.com/en/news/20211220_nbl_songoflondonmary/" target="_blank" rel="noopener noreferrer">ソングオブロンドンメアリー（GSC製造第1号・ラディエンスエボリューション）</a></li>
+            <li>Junie Moon 公式 — <a href="https://shop.juniemoon.jp/en/blogs/english/20230428-urbanfairyellie" target="_blank" rel="noopener noreferrer">アーバンフェアリーエリー最終仕様</a>／<a href="https://shop.juniemoon.jp/en/blogs/english/20260501-doll" target="_blank" rel="noopener noreferrer">2026年リリース最終仕様</a>／グッドスマイルカンパニー — <a href="https://www.goodsmile.com/en/product/11998/Blythe+Urban+Fairy+Ellie" target="_blank" rel="noopener noreferrer">製品ページ</a></li>
+            <li><a href="https://www.toyboxphilosopher.com/2022/05/patron-post-is-this-blythe.html?m=1" target="_blank" rel="noopener noreferrer">Toy Box Philosopher — Is This Blythe?（DBS／ICY／TBL 実物レビュー）</a></li>
+            <li><a href="https://planetblythe.neocities.org/newcomers/newbieHome" target="_blank" rel="noopener noreferrer">Planet Blythe — 新規向けガイド（公式／偽物／ファクトリー）</a></li>
+            <li><a href="https://shanniemakes.com/blythe-real-or-fake/" target="_blank" rel="noopener noreferrer">Shannie Makes — Blythe, Real or Fake?（所有者による実物比較）</a></li>
+            <li><a href="https://mooeyandmay.substack.com/p/real-blythe-fake-blythe-custom-blythe" target="_blank" rel="noopener noreferrer">Mooey &amp; May — Real Blythe | Fake Blythe | Custom Blythe Dolls（2025）</a></li>
+            <li><a href="https://www.thisisblytheisascam.com/where-to-buy-blythe/fake-blythes/" target="_blank" rel="noopener noreferrer">ThisIsBlytheIsAScam — Fake Blythe dolls</a>／<a href="https://www.dollreference.com/kenner-dolls-usa/" target="_blank" rel="noopener noreferrer">Doll Reference — Kenner dolls</a>／<a href="https://www.thisisblythe.com/vintage-blythe-doll/" target="_blank" rel="noopener noreferrer">This Is Blythe — Vintage Blythe Doll Guide</a></li>
+            <li><a href="https://www.diaryofadollhouse.com/ashton-drake-blythe-doll-replicas" target="_blank" rel="noopener noreferrer">Diary of a Dollhouse — Ashton Drake Blythe Doll Replicas</a>／<a href="https://www.worldcollectorsnet.com/articles/eyes-blythe-friends/" target="_blank" rel="noopener noreferrer">World Collectors Net — Eyes: Blythe &amp; Friends</a>／<a href="https://www.dollyinsider.com/good-smile-company-and-blythe-doll-what/" target="_blank" rel="noopener noreferrer">Dolly Insider — Good Smile Company and Blythe</a></li>
+          </ul>
+        </div>
+      </section>
+
+      </div><!-- /page-guide -->
+
+      <!-- ===== About page ===== -->
+      <div class="page" id="page-about" data-page="about">
+        <div class="sub-header">
+          <div class="sub-header-top"><a class="back-link" href="#/">← トップへ戻る</a><span class="page-crumb">ABOUT</span></div>
+          <div class="sub-tile-head">
+            <span class="sub-tile-icon"><svg width="30" height="30" aria-hidden="true"><use href="#ic-book"/></svg></span>
+            <div>
+              <h1 class="sub-tile-title">運営者情報</h1>
+              <p class="sub-tile-en">ABOUT</p>
+              <p class="sub-tile-desc">このサイトの運営方針と情報の扱いについて</p>
+            </div>
+          </div>
+          <nav class="sub-nav" aria-label="ページ移動">
+            <a class="sub-nav-tile" href="#/calendar"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-cal"/></svg></span>締切カレンダー</a>
+            <a class="sub-nav-tile" href="#/market"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-chart"/></svg></span>相場記録</a>
+            <a class="sub-nav-tile" href="#/guide"><span class="sub-nav-icon"><svg width="18" height="18" aria-hidden="true"><use href="#ic-eye"/></svg></span>見分けガイド</a>
+          </nav>
+        </div>
+      <div class="about-strip" id="about" style="margin-top:24px">
+        <section class="section">
+          <div class="about-tiles">
+            <article class="about-tile">
+              <h3>非公式の明記</h3>
+              <p>本サイトは個人運営の非公式ファンサイトです。メーカー公式の情報は、各公式サイトでご確認ください。</p>
+            </article>
+            <article class="about-tile">
+              <h3>出典と確認日</h3>
+              <p>発売・抽選・価格の情報には、出典と最終確認日を必ず併記します。確認できない情報は「未確認」と分けて書きます。</p>
+            </article>
+            <article class="about-tile">
+              <h3>情報提供</h3>
+              <p>締切や相場の情報提供は、運営者情報ページの窓口から受け付けています。</p>
+            </article>
+          </div>
+        </section>
+      </div>
+      </div><!-- /page-about -->
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span class="footer-brand">ドール図鑑</span>
+        <nav class="footer-links" aria-label="フッターメニュー">
+          <a href="#/about">運営者情報</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="表示言語">
+          <span class="lang-current" aria-current="true">日本語</span>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <span class="lang-soon" aria-disabled="true">EN<span class="lang-soon-tag">準備中</span></span>
+        </div>
+        <p>dollzukan.com ／ 本サイトは個人運営の非公式ファンサイトです。製品名・ブランド名は各権利者の商標です。価格と日程は確認日時点の情報です。</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var target = new Date("2026-12-18T00:00:00+09:00").getTime();
+        var el = {
+          d: document.getElementById("cd-days"),
+          h: document.getElementById("cd-hours"),
+          m: document.getElementById("cd-mins"),
+          s: document.getElementById("cd-secs")
+        };
+        function pad(n) { return (n < 10 ? "0" : "") + n; }
+        function tick() {
+          var diff = target - Date.now();
+          if (diff <= 0) {
+            el.d.textContent = "0"; el.h.textContent = "00"; el.m.textContent = "00"; el.s.textContent = "00";
+            return;
+          }
+          var sec = Math.floor(diff / 1000);
+          el.d.textContent = Math.floor(sec / 86400);
+          el.h.textContent = pad(Math.floor(sec % 86400 / 3600));
+          el.m.textContent = pad(Math.floor(sec % 3600 / 60));
+          el.s.textContent = pad(sec % 60);
+        }
+        tick();
+        setInterval(tick, 1000);
+      })();
+    </script>
+    <script>
+      (function () {
+        var img = document.getElementById("dollImg");
+        var frame = document.getElementById("dollFrame");
+        if (!img || !frame) return;
+        /* Whole-illustration swap: each variant is the same painting with
+           only the eye area redrawn, so nothing outside the eyes can move.
+           The colour change itself happens while the closed-eyes image is
+           on screen, so the swap is never visible. */
+        var colors = [
+          { name: "パープル", dot: "#a24fd8", src: "img/doll-purple.webp" },
+          { name: "ブルー", dot: "#2f8fe8", src: "img/doll-blue.webp" },
+          { name: "グリーン", dot: "#2fbf5f", src: "img/doll-green.webp" },
+          { name: "ブラウン", dot: "#f09c1f", src: "img/doll-brown.webp" }
+        ];
+        var closedSrc = "img/doll-closed.webp";
+        // Preload every variant (and decode) so a swap never waits on the network.
+        var preloads = [];
+        function preload(src) {
+          var p = new Image();
+          p.src = src;
+          preloads.push(p);
+          if (p.decode) { p.decode().catch(function () {}); }
+        }
+        for (var i = 0; i < colors.length; i++) preload(colors[i].src);
+        preload(closedSrc);
+
+        var idx = 0;
+        var blinking = false;
+        var timer = null;
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        function applyColor() {
+          var c = colors[idx];
+          img.src = c.src;
+        }
+        function blink() {
+          if (blinking) return;
+          idx = (idx + 1) % colors.length;
+          if (reduced) {
+            applyColor();
+            return;
+          }
+          blinking = true;
+          img.src = closedSrc; // eyes closed: change the colour underneath
+          setTimeout(function () {
+            applyColor(); // reopen with the next colour
+            blinking = false;
+          }, 190);
+        }
+        function schedule() {
+          if (reduced) return;
+          if (timer) clearTimeout(timer);
+          timer = setTimeout(function () {
+            if (!document.hidden) blink();
+            schedule();
+          }, 6000 + Math.random() * 8000);
+        }
+        frame.addEventListener("click", blink);
+        frame.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            blink();
+          }
+        });
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) {
+            if (timer) clearTimeout(timer);
+          } else {
+            schedule();
+          }
+        });
+        schedule();
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var routes = { "": "home", "/": "home", "/calendar": "calendar", "/market": "market", "/guide": "guide", "/about": "about" };
+        function current() { var h = location.hash.replace(/^#/, ""); return routes.hasOwnProperty(h) ? routes[h] : "home"; }
+        function render() {
+          var name = current();
+          var pages = document.querySelectorAll("[data-page]");
+          for (var i = 0; i < pages.length; i++) { pages[i].classList.toggle("active", pages[i].getAttribute("data-page") === name); }
+          var header = document.getElementById("siteHeader");
+          if (header) { header.classList.toggle("is-hidden", name !== "home"); }
+          window.scrollTo(0, 0);
+          var titles = { home: "ドール図鑑 トップページイメージ", calendar: "締切カレンダー｜ドール図鑑", market: "相場記録｜ドール図鑑", guide: "見分けガイド｜ドール図鑑", about: "運営者情報｜ドール図鑑" };
+          document.title = titles[name] || titles.home;
+        }
+        window.addEventListener("hashchange", render);
+        render();
+      })();
+    </script>
+
+    <script>
+      // Guide TOC tiles: the router owns location.hash (#/guide ...), so a
+      // plain "#guide-ch-n" anchor would be read as an unknown route and
+      // bounce back to the top page. Intercept the tap and scroll instead.
+      (function () {
+        var links = document.querySelectorAll("[data-toc-target]");
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener("click", function (e) {
+            e.preventDefault();
+            var target = document.getElementById(this.getAttribute("data-toc-target"));
+            if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
