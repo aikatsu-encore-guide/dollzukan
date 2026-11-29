@@ -1057,7 +1057,7 @@
       .cat-year { margin-top: 40px; }
       .cat-year:first-of-type { margin-top: 28px; }
       .cat-table-wrap {
-        overflow-x: auto;
+        overflow: hidden;
         border: 1px solid var(--line);
         border-radius: var(--radius);
         background: var(--surface);
@@ -1082,7 +1082,7 @@
         vertical-align: top;
       }
       .cat-table tr:last-child td { border-bottom: none; }
-      .cat-table td.name { white-space: nowrap; font-weight: 700; }
+      .cat-table td.name { font-weight: 700; overflow-wrap: break-word; }
       .cat-table td.name .en-name {
         display: block;
         font-size: 0.74rem; font-weight: 500; color: var(--ink-faint);
@@ -1093,6 +1093,10 @@
       .cat-table td.price .tax { font-size: 0.72rem; color: var(--ink-faint); margin-left: 4px; }
       .cat-table td .tag-note { margin-left: 8px; vertical-align: 2px; }
       .cat-note { font-size: 0.8rem; color: var(--ink-soft); margin: 14px 0 0; }
+      @media (max-width: 560px) {
+        table.cat-table { font-size: 0.85rem; }
+        .cat-table th, .cat-table td { padding-left: 10px; padding-right: 10px; }
+      }
     </style>
   </head>
   <body>
