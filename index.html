@@ -5,7 +5,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>ドール図鑑｜ブライスの締切・相場・カタログ</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -132,6 +135,12 @@
         align-items: center;
         gap: clamp(14px, 2.6vw, 22px);
         margin: 0 0 18px;
+      }
+      .site-icon {
+        width: clamp(58px, 9vw, 86px);
+        height: auto;
+        border-radius: 22%;
+        flex: none;
       }
       .header-title {
         font-family: "Kaisei Decol", "Hina Mincho", serif;
@@ -1095,6 +1104,7 @@
           <div class="header-text">
             <p class="header-eyebrow">DOLLZUKAN.COM</p>
             <div class="header-title-row">
+              <img class="site-icon" src="icon-512.png" alt="" width="86" height="86" style="width:clamp(58px,9vw,86px);height:auto" />
               <p class="header-title">ドール図鑑</p>
             </div>
             <p class="header-lede">ブライスを中心に、抽選・予約の締切と売却相場を記録する図鑑です。締切は短く、気づいたときには終わっていることも多いため、一つひとつの情報を集約し、発信しています。</p>
